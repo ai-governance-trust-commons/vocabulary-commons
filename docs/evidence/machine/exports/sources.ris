@@ -1956,3 +1956,348 @@ AU  - Project MONAI
 UR  - https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94
 N1  - Source ID SRC-176. Publication date as recorded: None. Original publication inspected in cited scope. Source inspection is not independent verification.
 ER  - 
+
+TY  - GEN
+ID  - SRC-177
+TI  - Measuring and mitigating agent sandbox escape with Siren
+PB  - Anthropic
+AU  - Anthropic
+PY  - 2026
+UR  - https://safeguards.anthropic.com/2026/siren/
+N1  - Source ID SRC-177. Publication date as recorded: 2026-11-24. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-178
+TI  - Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)
+PB  - Wang et al.
+AU  - Wang et al.
+PY  - 2026
+UR  - https://arxiv.org/abs/2611.26553v1
+N1  - Source ID SRC-178. Publication date as recorded: 2026-11-19. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-179
+TI  - PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence
+PB  - Luo et al.
+AU  - Luo et al.
+PY  - 2026
+UR  - https://arxiv.org/html/2611.34215v1
+N1  - Source ID SRC-179. Publication date as recorded: 2026-11-25. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-180
+TI  - The Detour Is the Danger: Preserving Security During LLM Agent Recovery
+PB  - Ma et al.
+AU  - Ma et al.
+PY  - 2026
+UR  - https://arxiv.org/html/2611.33605v1
+N1  - Source ID SRC-180. Publication date as recorded: 2026-11-25. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-181
+TI  - Scoring Recovery-Time Agent Security: Proposals, Effects, and Retry Instructions
+PB  - Paul Deepakraj Retinraj
+AU  - Paul Deepakraj Retinraj
+PY  - 2026
+UR  - https://arxiv.org/html/2611.31318v1
+N1  - Source ID SRC-181. Publication date as recorded: 2026-11-23. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-182
+TI  - Notice regarding deepseek/deepseek-v4.1-flash, 8 to 10 November 2026
+PB  - Prime Intellect
+AU  - Prime Intellect
+PY  - 2026
+UR  - https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution
+N1  - Source ID SRC-182. Publication date as recorded: 2026-11-19. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-183
+TI  - Microsoft Agent Framework repository update
+PB  - Microsoft
+AU  - Microsoft
+PY  - 2026
+UR  - https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/
+N1  - Source ID SRC-183. Publication date as recorded: 2026-11-25. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-184
+TI  - Microsoft agent-framework Compromised: Credential Stealer Targets Azure and CI Pipelines
+PB  - Wiz Research
+AU  - Wiz Research
+PY  - 2026
+UR  - https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi
+N1  - Source ID SRC-184. Publication date as recorded: 2026-11-17. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-185
+TI  - Malicious code in agent-framework (PyPI)
+PB  - GitHub Advisory Database
+AU  - GitHub Advisory Database
+PY  - 2026
+UR  - https://github.com/advisories/GHSA-764m-3ppc-5m73
+N1  - Source ID SRC-185. Publication date as recorded: 2026-11-18. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-186
+TI  - Rapid Review into Australian Government arrangements for an AI-driven cyber incident
+PB  - Australian Department of the Prime Minister and Cabinet
+AU  - Australian Department of the Prime Minister and Cabinet
+PY  - 2026
+UR  - https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident
+N1  - Source ID SRC-186. Publication date as recorded: 2026-11-20. Original publication inspected in cited scope. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-187
+TI  - When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval
+PB  - arXiv
+AU  - Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski
+PY  - 2026
+UR  - https://arxiv.org/html/2612.05226v1
+N1  - Source ID SRC-187. Publication date as recorded: 2026-12-03. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-188
+TI  - SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets
+PB  - arXiv
+AU  - You and colleagues
+PY  - 2026
+UR  - https://arxiv.org/html/2612.03456v1
+N1  - Source ID SRC-188. Publication date as recorded: 2026-12-02. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-189
+TI  - Beyond Competence
+PB  - arXiv
+AU  - Wang, Zhao and Yan
+PY  - 2026
+UR  - https://arxiv.org/html/2612.05529v1
+N1  - Source ID SRC-189. Publication date as recorded: 2026-12-03. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-190
+TI  - Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation
+PB  - arXiv
+AU  - You Liu and Quanchao Lu
+PY  - 2026
+UR  - https://arxiv.org/html/2612.04803v1
+N1  - Source ID SRC-190. Publication date as recorded: 2026-12-03. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-191
+TI  - How AI systems are becoming harder to monitor
+PB  - UK AI Security Institute
+AU  - UK AI Security Institute
+UR  - https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor
+N1  - Source ID SRC-191. Publication date as recorded: None. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-192
+TI  - Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages
+PB  - arXiv
+AU  - Yuxiang Wei and colleagues
+PY  - 2026
+UR  - https://arxiv.org/html/2612.05742v1
+N1  - Source ID SRC-192. Publication date as recorded: 2026-12-03. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-193
+TI  - Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error
+PB  - arXiv
+AU  - Yongsheng Lian
+PY  - 2026
+UR  - https://arxiv.org/html/2612.04570v1
+N1  - Source ID SRC-193. Publication date as recorded: 2026-12-02. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-194
+TI  - Checking an AI’s homework
+PB  - Joan Velja
+AU  - Joan Velja
+PY  - 2026
+UR  - https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework
+N1  - Source ID SRC-194. Publication date as recorded: 2026-12-03. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-195
+TI  - Horizon Labs team account of evaluation practices
+PB  - Horizon Labs
+AU  - Horizon Labs
+UR  - https://horizon-labs.ai/#bad-practices
+N1  - Source ID SRC-195. Publication date as recorded: None. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-196
+TI  - Takeaways from practicing incident investigation
+PB  - METR
+AU  - METR
+PY  - 2026
+UR  - https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/
+N1  - Source ID SRC-196. Publication date as recorded: 2026-12-01. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-197
+TI  - How Perplexity defended against an autonomous AI attacker
+PB  - Perplexity
+AU  - Perplexity
+PY  - 2026
+UR  - https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
+N1  - Source ID SRC-197. Publication date as recorded: 2026-12-02. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-198
+TI  - Migrating our Messages API to Rust
+PB  - Anthropic Engineering
+AU  - Anthropic Engineering
+PY  - 2026
+UR  - https://www.anthropic.com/research/migrating-api-to-rust
+N1  - Source ID SRC-198. Publication date as recorded: 2026-11-25. Weekly review 2026-12-05. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-199
+TI  - Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents
+PB  - arXiv
+AU  - Zichun Su and Mi Zhang
+PY  - 2026
+UR  - https://arxiv.org/abs/2612.06991v1
+N1  - Source ID SRC-199. Publication date as recorded: 2026-12-04. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-200
+TI  - Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+PB  - arXiv
+AU  - Faouzi El Yagoubi, Alejandro Quintero and Ranwa Al Mallah
+PY  - 2026
+UR  - https://arxiv.org/html/2612.07857v1
+N1  - Source ID SRC-200. Publication date as recorded: 2026-12-04. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-201
+TI  - relational omission
+PB  - arXiv
+AU  - Talasila and colleagues
+UR  - https://arxiv.org/html/2612.13127v1
+N1  - Source ID SRC-201. Publication date as recorded: None. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-202
+TI  - AI Agents Can Self-Govern
+PB  - arXiv
+AU  - Davide Paglieri and colleagues
+PY  - 2026
+UR  - https://arxiv.org/html/2612.07908v1
+N1  - Source ID SRC-202. Publication date as recorded: 2026-12-04. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-203
+TI  - The political economy of multi-agent governance
+PB  - Anthropic
+AU  - Anthropic
+PY  - 2026
+UR  - https://www.anthropic.com/research/multi-agent-governance
+N1  - Source ID SRC-203. Publication date as recorded: 2026-12-09. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-204
+TI  - Pretraining Data Can Play a Large Role in Misalignment
+PB  - Jacob Goldman-Wetzler and colleagues
+AU  - Jacob Goldman-Wetzler and colleagues
+PY  - 2026
+UR  - https://alignment.anthropic.com/2026/pretraining-misalignment/
+N1  - Source ID SRC-204. Publication date as recorded: 2026-12-09. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-205
+TI  - Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection
+PB  - arXiv
+AU  - Geonwoo Kim and colleagues
+PY  - 2026
+UR  - https://arxiv.org/html/2612.15592v1
+N1  - Source ID SRC-205. Publication date as recorded: 2026-12-07. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-206
+TI  - Escrow · Authorizing Agent Tool Calls on Clean Model State
+PB  - arXiv
+AU  - Xu Zheng and colleagues
+PY  - 2026
+UR  - https://arxiv.org/html/2612.15274v1
+N1  - Source ID SRC-206. Publication date as recorded: 2026-12-09. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-207
+TI  - Portable Units of Knowledge for Framework-Free Scientific Agent Systems
+PB  - arXiv
+AU  - Shray Mathur, Esther H. R. Tsai and Kevin G. Yager
+PY  - 2026
+UR  - https://arxiv.org/html/2612.15769v1
+N1  - Source ID SRC-207. Publication date as recorded: 2026-12-09. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-208
+TI  - Truth Retention and Error Correction
+PB  - arXiv
+AU  - Qingquan Zhang and colleagues
+PY  - 2026
+UR  - https://arxiv.org/html/2612.16188v1
+N1  - Source ID SRC-208. Publication date as recorded: 2026-12-10. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-209
+TI  - Respecting Warnings
+PB  - OpenAI
+AU  - OpenAI
+UR  - https://deploymentsafety.openai.com/gpt-6-3-astra/alignment
+N1  - Source ID SRC-209. Publication date as recorded: None. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-210
+TI  - Protect AI agents in real time using Microsoft Defender
+PB  - Microsoft
+AU  - Microsoft
+UR  - https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection
+N1  - Source ID SRC-210. Publication date as recorded: None. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-211
+TI  - Diagnosing Coordination Failures in Multi-Agent LLM Systems
+PB  - arXiv
+AU  - Shun Cao
+PY  - 2026
+UR  - https://arxiv.org/abs/2612.06884v1
+N1  - Source ID SRC-211. Publication date as recorded: 2026-12-04. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
+ER  - 

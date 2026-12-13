@@ -1,6 +1,6 @@
 {
   "contract_version": "1.0",
-  "dataset_version": "0.5.6-review.3",
+  "dataset_version": "0.5.6-review.5",
   "notice": "One source record is not necessarily one independent study or corroborator.",
   "sources": [
     {
@@ -872,6 +872,181 @@
       "id": "SRC-176",
       "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-176.json",
       "original_url": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94"
+    },
+    {
+      "id": "SRC-177",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-177.json",
+      "original_url": "https://safeguards.anthropic.com/2026/siren/"
+    },
+    {
+      "id": "SRC-178",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-178.json",
+      "original_url": "https://arxiv.org/abs/2611.26553v1"
+    },
+    {
+      "id": "SRC-179",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-179.json",
+      "original_url": "https://arxiv.org/html/2611.34215v1"
+    },
+    {
+      "id": "SRC-180",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-180.json",
+      "original_url": "https://arxiv.org/html/2611.33605v1"
+    },
+    {
+      "id": "SRC-181",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-181.json",
+      "original_url": "https://arxiv.org/html/2611.31318v1"
+    },
+    {
+      "id": "SRC-182",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-182.json",
+      "original_url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution"
+    },
+    {
+      "id": "SRC-183",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-183.json",
+      "original_url": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/"
+    },
+    {
+      "id": "SRC-184",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-184.json",
+      "original_url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
+    },
+    {
+      "id": "SRC-185",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-185.json",
+      "original_url": "https://github.com/advisories/GHSA-764m-3ppc-5m73"
+    },
+    {
+      "id": "SRC-186",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-186.json",
+      "original_url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident"
+    },
+    {
+      "id": "SRC-187",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-187.json",
+      "original_url": "https://arxiv.org/html/2612.05226v1"
+    },
+    {
+      "id": "SRC-188",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-188.json",
+      "original_url": "https://arxiv.org/html/2612.03456v1"
+    },
+    {
+      "id": "SRC-189",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-189.json",
+      "original_url": "https://arxiv.org/html/2612.05529v1"
+    },
+    {
+      "id": "SRC-190",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-190.json",
+      "original_url": "https://arxiv.org/html/2612.04803v1"
+    },
+    {
+      "id": "SRC-191",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-191.json",
+      "original_url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    },
+    {
+      "id": "SRC-192",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-192.json",
+      "original_url": "https://arxiv.org/html/2612.05742v1"
+    },
+    {
+      "id": "SRC-193",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-193.json",
+      "original_url": "https://arxiv.org/html/2612.04570v1"
+    },
+    {
+      "id": "SRC-194",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-194.json",
+      "original_url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework"
+    },
+    {
+      "id": "SRC-195",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-195.json",
+      "original_url": "https://horizon-labs.ai/#bad-practices"
+    },
+    {
+      "id": "SRC-196",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-196.json",
+      "original_url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
+    },
+    {
+      "id": "SRC-197",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-197.json",
+      "original_url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    },
+    {
+      "id": "SRC-198",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-198.json",
+      "original_url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "id": "SRC-199",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-199.json",
+      "original_url": "https://arxiv.org/abs/2612.06991v1"
+    },
+    {
+      "id": "SRC-200",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-200.json",
+      "original_url": "https://arxiv.org/html/2612.07857v1"
+    },
+    {
+      "id": "SRC-201",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-201.json",
+      "original_url": "https://arxiv.org/html/2612.13127v1"
+    },
+    {
+      "id": "SRC-202",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-202.json",
+      "original_url": "https://arxiv.org/html/2612.07908v1"
+    },
+    {
+      "id": "SRC-203",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-203.json",
+      "original_url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
+    {
+      "id": "SRC-204",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-204.json",
+      "original_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "id": "SRC-205",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-205.json",
+      "original_url": "https://arxiv.org/html/2612.15592v1"
+    },
+    {
+      "id": "SRC-206",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-206.json",
+      "original_url": "https://arxiv.org/html/2612.15274v1"
+    },
+    {
+      "id": "SRC-207",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-207.json",
+      "original_url": "https://arxiv.org/html/2612.15769v1"
+    },
+    {
+      "id": "SRC-208",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-208.json",
+      "original_url": "https://arxiv.org/html/2612.16188v1"
+    },
+    {
+      "id": "SRC-209",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-209.json",
+      "original_url": "https://deploymentsafety.openai.com/gpt-6-3-astra/alignment"
+    },
+    {
+      "id": "SRC-210",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-210.json",
+      "original_url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+    },
+    {
+      "id": "SRC-211",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-211.json",
+      "original_url": "https://arxiv.org/abs/2612.06884v1"
     }
   ]
 }

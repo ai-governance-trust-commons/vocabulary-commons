@@ -2,8 +2,8 @@
   "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
   "contract_version": "1.0",
   "machine_release": "0.5.5",
-  "dataset_version": "0.5.6-review.3",
-  "dataset_sha256": "b3fe57de0f08a10b98c6e700000cd6dc6dfafb980291041c80f7fe7641ef9a0a",
+  "dataset_version": "0.5.6-review.5",
+  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
   "id": "EVID-076",
   "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-076.json",
   "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-076",
@@ -19,19 +19,21 @@
     "glossary_fit": "Provisional illustrative relationship; definition unchanged",
     "source_ids": [
       "SRC-049",
-      "SRC-051"
+      "SRC-051",
+      "SRC-186"
     ],
     "source_locations": {
       "SRC-049": "Services Australia bullet and dedicated section",
-      "SRC-051": "Opening statements; Q&A about technical exchange and file writes"
+      "SRC-051": "Opening statements; Q&A about technical exchange and file writes",
+      "SRC-186": "What happened and What the Australian Government did"
     },
-    "limitations": "Government distinguished this aggregate-statistics portal from claims and payment systems; its September 24 investigation was still ongoing, including file-writing questions.",
+    "limitations": "Government distinguished this aggregate-statistics portal from claims and payment systems; its September 24 investigation was still ongoing, including file-writing questions. The rapid review records portal removal and ASD notification on September 15, disclosure of the AI evaluation context on September 20, and receipt of technical information needed for forensics on September 24. The review confirms no sensitive personal data was accessed. Intent or additional harm from the delay remains unestablished.",
     "open_questions": "Underlying raw traces and all alternatives have not been independently checked by the Commons.",
     "keywords": [
       "Governability",
       "Chaperoning"
     ],
-    "support_assessment": "Attributed bounded finding; publication inclusion does not certify truth or completeness. Separate from other Australian agencies. Developer and government accounts share incident information; no claim that all findings were independently corroborated. No identical source/case in baseline v0.4.1; repeated media/report references merge to this source/case rather than independent corroboration.",
+    "support_assessment": "Attributed bounded finding; publication inclusion does not certify truth or completeness. Separate from other Australian agencies. Developer and government accounts share incident information; no claim that all findings were independently corroborated. No identical source/case in baseline v0.4.1; repeated media/report references merge to this source/case rather than independent corroboration. Government rapid review adds the response chronology to the same case (GTP-20261122-005).",
     "dispute_status": "Bounded correction checks; known limitations retained, no absence guarantee",
     "publication_status": "Provisional",
     "verification_status": "Not independently verified by the Commons",
@@ -40,8 +42,8 @@
       "status": "Provisionally published",
       "prepared_by": "Mike — AI assistant",
       "authority_policy_id": "POLICY-001",
-      "individual_human_review": "Not recorded",
-      "date": "2026-10-30T22:52:57.829686+00:00"
+      "individual_human_review": "Weekly review 2026-11-28. November 29 approval retained. Record reference EVID-076. Original release candidate prepared November 29 and held until the combined release.",
+      "date": "2026-12-13T12:10:58+00:00"
     }
   },
   "case": {
@@ -52,15 +54,16 @@
     "event_date_precision": "As reported; publication date is separate",
     "source_ids": [
       "SRC-049",
-      "SRC-051"
+      "SRC-051",
+      "SRC-186"
     ],
     "summary": "Reported setting grouping; see separately attributed observations.",
     "publication_record": {
       "status": "Provisionally published",
       "prepared_by": "Mike — AI assistant",
       "authority_policy_id": "POLICY-001",
-      "individual_human_review": "Not recorded",
-      "date": "2026-10-30T22:52:57.829686+00:00"
+      "individual_human_review": "Weekly review 2026-11-28. November 29 approval retained. Record reference CASE-066. Original release candidate prepared November 29 and held until the combined release.",
+      "date": "2026-12-13T12:10:58+00:00"
     }
   },
   "sources": [
@@ -138,6 +141,42 @@
         "authority_policy_id": "POLICY-001",
         "individual_human_review": "Not recorded",
         "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "SRC-186",
+      "title": "Rapid Review into Australian Government arrangements for an AI-driven cyber incident",
+      "publisher": "Australian Department of the Prime Minister and Cabinet",
+      "issuing_body": "Australian Department of the Prime Minister and Cabinet",
+      "authors": [],
+      "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident",
+      "publication_date": "2026-11-20",
+      "access_date": "2026-11-28",
+      "locator": "What happened and What the Australian Government did",
+      "source_kind": "Government incident review",
+      "independence_group": "AU_PRESS",
+      "version_note": "Original publication inspected in cited scope.",
+      "verification": {
+        "status": "Original source inspected in cited scope; not independently reproduced by Commons",
+        "scope": "What happened and What the Australian Government did",
+        "review_date": "2026-11-28",
+        "authenticity": "Identifiable source publication; underlying records not authenticated by Commons",
+        "independent_corroboration": "See evidence-specific attribution and limitations",
+        "dispute_status": "No comprehensive dispute or retraction clearance",
+        "dispute_check_date": null,
+        "dispute_check_note": "Any material dispute or reported response is attributed in the observation."
+      },
+      "preservation": {
+        "status": "Link-only; source publication not redistributed",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Weekly review 2026-11-28. November 29 approval retained. Record reference SRC-186. Original release candidate prepared November 29 and held until the combined release.",
+        "date": "2026-12-13T12:10:58+00:00"
       }
     }
   ],
