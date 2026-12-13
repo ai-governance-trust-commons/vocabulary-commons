@@ -1,0 +1,104 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.5",
+  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
+  "id": "EVID-234",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-234.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-234",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-234",
+    "title": "Migrating our Messages API to Rust",
+    "case_id": "CASE-210",
+    "observation": "Anthropic used one model reply in a shadow comparison of software implementations. Checkpoint discrepancy fingerprints helped locate differences while limiting access to customer text.",
+    "evidence_standing": "Source-reported case",
+    "evidence_standing_label": "Reported observation",
+    "glossary_fit": "Bounded evidence. Founding definitions and standings retained.",
+    "source_ids": [
+      "SRC-198"
+    ],
+    "source_locations": {
+      "SRC-198": "Anthropic Engineering, Detecting parity with production and Verification loops"
+    },
+    "limitations": "The shared reply holds model variation constant and contributes one model observation per comparison. The account is subject to sampling, stage masking and changing comparison coverage.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "Weekly review 2026-12-05 · GTP-20261130-003–005. See attributed sources and limits.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261130-003–005.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-210",
+    "title": "Migrating our Messages API to Rust",
+    "kind": "Source-reported case",
+    "event_date": null,
+    "event_date_precision": "See dated source and weekly review. Exact event date not established here.",
+    "summary": "Anthropic used one model reply in a shadow comparison of software implementations. Checkpoint discrepancy fingerprints helped locate differences while limiting access to customer text.",
+    "source_ids": [
+      "SRC-198"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261130-003–005.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-198",
+      "title": "Migrating our Messages API to Rust",
+      "publisher": "Anthropic Engineering",
+      "issuing_body": "Anthropic Engineering",
+      "authors": [
+        "Anthropic Engineering"
+      ],
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "publication_date": "2026-11-25",
+      "access_date": "2026-12-05",
+      "locator": "Anthropic Engineering, Detecting parity with production and Verification loops",
+      "source_kind": "Public source account",
+      "independence_group": "SRC-198",
+      "version_note": "Weekly review 2026-12-05. Source section retained in locator.",
+      "verification": {
+        "status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+        "scope": "Anthropic Engineering, Detecting parity with production and Verification loops",
+        "review_date": "2026-12-05",
+        "authenticity": "Attributed to the linked publication.",
+        "independent_corroboration": "See case-specific qualifications.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261130-003–005.",
+        "date": "2026-12-13T12:10:58+00:00"
+      }
+    }
+  ],
+  "terms": [],
+  "relationships": [],
+  "source_dependencies": [],
+  "withdrawal": null
+}

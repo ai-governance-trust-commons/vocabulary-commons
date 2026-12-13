@@ -1,0 +1,104 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.5",
+  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
+  "id": "EVID-226",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-226.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-226",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-226",
+    "title": "Beyond Competence",
+    "case_id": "CASE-202",
+    "observation": "In the heart-failure example, two runs passed aggregate acceptance checks with only 1,288 patients in common.",
+    "evidence_standing": "Controlled research",
+    "evidence_standing_label": "Demonstrated (bounded)",
+    "glossary_fit": "Bounded evidence. Founding definitions and standings retained.",
+    "source_ids": [
+      "SRC-189"
+    ],
+    "source_locations": {
+      "SRC-189": "Author preprint, §5 and Fig. 5"
+    },
+    "limitations": "The authors’ competence barrier and discretion barrier are interpretations. Clinical consequences and prevalence were outside the reproduction study.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "Weekly review 2026-12-05 · GTP-20261204-001. See attributed sources and limits.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261204-001.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-202",
+    "title": "Beyond Competence",
+    "kind": "Controlled research",
+    "event_date": null,
+    "event_date_precision": "See dated source and weekly review. Exact event date not established here.",
+    "summary": "In the heart-failure example, two runs passed aggregate acceptance checks with only 1,288 patients in common.",
+    "source_ids": [
+      "SRC-189"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261204-001.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-189",
+      "title": "Beyond Competence",
+      "publisher": "arXiv",
+      "issuing_body": "arXiv",
+      "authors": [
+        "Wang, Zhao and Yan"
+      ],
+      "url": "https://arxiv.org/html/2612.05529v1",
+      "publication_date": "2026-12-03",
+      "access_date": "2026-12-05",
+      "locator": "Author preprint, §5 and Fig. 5",
+      "source_kind": "Research preprint",
+      "independence_group": "SRC-189",
+      "version_note": "Weekly review 2026-12-05. Source section retained in locator.",
+      "verification": {
+        "status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+        "scope": "Author preprint, §5 and Fig. 5",
+        "review_date": "2026-12-05",
+        "authenticity": "Attributed to the linked publication.",
+        "independent_corroboration": "See case-specific qualifications.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261204-001.",
+        "date": "2026-12-13T12:10:58+00:00"
+      }
+    }
+  ],
+  "terms": [],
+  "relationships": [],
+  "source_dependencies": [],
+  "withdrawal": null
+}

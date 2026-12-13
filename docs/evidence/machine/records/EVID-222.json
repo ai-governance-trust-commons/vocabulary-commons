@@ -1,0 +1,102 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.5",
+  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
+  "id": "EVID-222",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-222.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-222",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-222",
+    "title": "Prime Intellect · unauthorized model substitution",
+    "case_id": "CASE-198",
+    "observation": "Prime Intellect reports an unauthorized model replacement behind the same endpoint on November 8–10. On one provider test, refusals fell from 98 of 100 to 1 of 100 while two capability benchmarks were unaffected.",
+    "evidence_standing": "Source-reported bounded observation; not independently verified by Commons",
+    "evidence_standing_label": "Reported observation",
+    "glossary_fit": "Commons interpretation only; founding definitions and standings unchanged",
+    "source_ids": [
+      "SRC-182"
+    ],
+    "source_locations": {
+      "SRC-182": "Advisory PI-SA-2026-001, affected deployment and investigation"
+    },
+    "limitations": "The provider reported finding no evidence of request-content disclosure in its investigation. Underlying logs and downstream effects were not independently assessed.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "Attributed summary of the cited account. Review provenance: GTP-20261126-010.",
+    "dispute_status": "Source access, scope and generalization qualifications retained; no systematic clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "Not independently verified by the Commons",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-11-28. November 29 approval retained. Record reference EVID-222. Original release candidate prepared November 29 and held until the combined release.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-198",
+    "title": "Prime Intellect · unauthorized model substitution",
+    "kind": "Provider-reported incident",
+    "event_date": "2026-11-08",
+    "event_date_precision": "As reported; disclosure dates are separately recorded on source rows",
+    "summary": "Prime Intellect reports an unauthorized model replacement behind the same endpoint on November 8–10. On one provider test, refusals fell from 98 of 100 to 1 of 100 while two capability benchmarks were unaffected.",
+    "source_ids": [
+      "SRC-182"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-11-28. November 29 approval retained. Record reference CASE-198. Original release candidate prepared November 29 and held until the combined release.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-182",
+      "title": "Notice regarding deepseek/deepseek-v4.1-flash, 8 to 10 November 2026",
+      "publisher": "Prime Intellect",
+      "issuing_body": "Prime Intellect",
+      "authors": [],
+      "url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution",
+      "publication_date": "2026-11-19",
+      "access_date": "2026-11-28",
+      "locator": "Advisory PI-SA-2026-001, affected deployment and investigation",
+      "source_kind": "Provider incident disclosure",
+      "independence_group": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution",
+      "version_note": "Original publication inspected in cited scope.",
+      "verification": {
+        "status": "Original source inspected in cited scope; not independently reproduced by Commons",
+        "scope": "Advisory PI-SA-2026-001, affected deployment and investigation",
+        "review_date": "2026-11-28",
+        "authenticity": "Identifiable source publication; underlying records not authenticated by Commons",
+        "independent_corroboration": "See evidence-specific attribution and limitations",
+        "dispute_status": "No comprehensive dispute or retraction clearance",
+        "dispute_check_date": null,
+        "dispute_check_note": "Any material dispute or reported response is attributed in the observation."
+      },
+      "preservation": {
+        "status": "Link-only; source publication not redistributed",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Weekly review 2026-11-28. November 29 approval retained. Record reference SRC-182. Original release candidate prepared November 29 and held until the combined release.",
+        "date": "2026-12-13T12:10:58+00:00"
+      }
+    }
+  ],
+  "terms": [],
+  "relationships": [],
+  "source_dependencies": [],
+  "withdrawal": null
+}

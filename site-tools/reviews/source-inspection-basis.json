@@ -1697,6 +1697,341 @@
       "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
       "recorded_scope": "Summary",
       "recorded_review_date": "2026-11-21"
+    },
+    {
+      "source_id": "SRC-177",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Evaluation awareness and Figures 7, 9 and 10",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-178",
+      "basis": "abstract_only",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Version 1 abstract",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-179",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Version 1, section 5.2 and Table 1",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-180",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Version 1, separate 864-run comparison and Figure 10",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-181",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Version 1, section 6.5 and Table 6",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-182",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Advisory PI-SA-2026-001, affected deployment and investigation",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-183",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Affected package and publication scope",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-184",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Incident summary and November 18 update",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-185",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "Advisory summary",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-186",
+      "basis": "direct",
+      "actors": [
+        "Mike — AI assistant"
+      ],
+      "basis_note": "Reviewed for the November 28 evidence batch in the cited scope.",
+      "recorded_status": "Original source inspected in cited scope; not independently reproduced by Commons",
+      "recorded_scope": "What happened and What the Australian Government did",
+      "recorded_review_date": "2026-11-28"
+    },
+    {
+      "source_id": "SRC-187",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "You et al., §§4–5.5",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-188",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "You et al., §§IV–V, IX and Appendix C",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-189",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Author preprint, §5 and Fig. 5",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-190",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Liu and Lu, Cancellation Probe",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-191",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "AISI, Figs. 1–2 and measurement limitations",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-192",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Wei et al., Table 2 and review-content analyses",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-193",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Lian et al., Table 3 and matched private revision",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-194",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Velja, emotion classifier",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-195",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Team account",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-196",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "METR, §§3.2–3.5",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-197",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Perplexity, timeline and response",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-198",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Anthropic Engineering, Detecting parity with production and Verification loops",
+      "recorded_review_date": "2026-12-05"
+    },
+    {
+      "source_id": "SRC-199",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Su and Zhang, abstract and results",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-200",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "El Yagoubi et al., abstract and experiment",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-201",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Talasila et al., §§4.2–4.4",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-202",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Paglieri et al., §§3–6 and Appendix B",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-203",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Anthropic, rule proliferation and Figure 4",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-204",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Goldman-Wetzler et al., Figure 15",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-205",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Kim et al., Table 5 and limitations",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-206",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Zheng et al., §4 and Appendix F",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-207",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Mathur, Tsai and Yager, §§2.1–2.2",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-208",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Zhang et al., Figure 5",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-209",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "OpenAI, Respecting Warnings",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-210",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Microsoft Learn, migration notice",
+      "recorded_review_date": "2026-12-12"
+    },
+    {
+      "source_id": "SRC-211",
+      "basis": "unspecified",
+      "actors": [],
+      "basis_note": "Weekly review records the source and scope. Individual source-access route not asserted here.",
+      "recorded_status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+      "recorded_scope": "Cao, primary abstract",
+      "recorded_review_date": "2026-12-12"
     }
   ]
 }

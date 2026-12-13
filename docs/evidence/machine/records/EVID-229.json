@@ -1,0 +1,104 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.5",
+  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
+  "id": "EVID-229",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-229.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-229",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-229",
+    "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+    "case_id": "CASE-205",
+    "observation": "In a retrospective benchmark of 1,404 submissions, discussion increased shared errors without improving scores against the recorded human comparator. Some interventions improved coverage in written reviews.",
+    "evidence_standing": "Controlled research",
+    "evidence_standing_label": "Demonstrated (bounded)",
+    "glossary_fit": "Bounded evidence. Founding definitions and standings retained.",
+    "source_ids": [
+      "SRC-192"
+    ],
+    "source_locations": {
+      "SRC-192": "Wei et al., Table 2 and review-content analyses"
+    },
+    "limitations": "Selected review setting. Recorded conference judgments are a fallible comparator.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "Weekly review 2026-12-05 · GTP-20261205-002. See attributed sources and limits.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261205-002.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-205",
+    "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+    "kind": "Controlled research",
+    "event_date": null,
+    "event_date_precision": "See dated source and weekly review. Exact event date not established here.",
+    "summary": "In a retrospective benchmark of 1,404 submissions, discussion increased shared errors without improving scores against the recorded human comparator. Some interventions improved coverage in written reviews.",
+    "source_ids": [
+      "SRC-192"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261205-002.",
+      "date": "2026-12-13T12:10:58+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-192",
+      "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+      "publisher": "arXiv",
+      "issuing_body": "arXiv",
+      "authors": [
+        "Yuxiang Wei and colleagues"
+      ],
+      "url": "https://arxiv.org/html/2612.05742v1",
+      "publication_date": "2026-12-03",
+      "access_date": "2026-12-05",
+      "locator": "Wei et al., Table 2 and review-content analyses",
+      "source_kind": "Research preprint",
+      "independence_group": "SRC-192",
+      "version_note": "Weekly review 2026-12-05. Source section retained in locator.",
+      "verification": {
+        "status": "Cited and scoped in the weekly evidence review. No independent reproduction.",
+        "scope": "Wei et al., Table 2 and review-content analyses",
+        "review_date": "2026-12-05",
+        "authenticity": "Attributed to the linked publication.",
+        "independent_corroboration": "See case-specific qualifications.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Weekly review 2026-12-05. December 13 authorization for the combined release. Record reference GTP-20261205-002.",
+        "date": "2026-12-13T12:10:58+00:00"
+      }
+    }
+  ],
+  "terms": [],
+  "relationships": [],
+  "source_dependencies": [],
+  "withdrawal": null
+}
