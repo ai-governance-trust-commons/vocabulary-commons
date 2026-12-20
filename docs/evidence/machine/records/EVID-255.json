@@ -1,0 +1,168 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-255",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-255.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-255",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-255",
+    "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+    "case_id": "CASE-227",
+    "observation": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks.",
+    "evidence_standing": "Controlled research",
+    "evidence_standing_label": "Demonstrated (bounded)",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-216"
+    ],
+    "source_locations": {
+      "SRC-216": "Version 2 abstract and methods"
+    },
+    "limitations": "Version 2 selected Linux guard comparisons and observed writes. Distinguish noninvocation, benign tests and narrower observed effects from production frequency or absolute protection.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-04. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-227",
+    "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+    "kind": "Controlled research",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks.",
+    "source_ids": [
+      "SRC-216"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-216",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Xinhua Xiao"
+      ],
+      "url": "https://arxiv.org/abs/2612.22175",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "Version 2 abstract and methods",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-04",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Version 2 abstract and methods",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-chaperoning",
+      "name": "Chaperoning",
+      "definition": "The continuing supervisory activity of independently observing consequential behavior, exercising informed judgment, and intervening effectively when appropriate. This requires access, competence, authority, and an actual ability to alter outcomes—not nominal participation or an agent merely stating that an action is inappropriate.",
+      "vocabulary": "Working",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#chaperoning",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-reference-environment-integrity",
+      "name": "Reference environment integrity",
+      "definition": "The reliability, provenance, completeness, and resistance to manipulation of information used to make operational or assurance judgments, including documents, logs, telemetry, evidence, and monitoring outputs.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#reference-environment-integrity",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-470",
+      "from_id": "EVID-255",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks. Version 2 selected Linux guard comparisons and observed writes. Distinguish noninvocation, benign tests and narrower observed effects from production frequency or absolute protection.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-471",
+      "from_id": "EVID-255",
+      "to_id": "TERM-reference-environment-integrity",
+      "relationship_type": "qualifies",
+      "explanation": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks. Version 2 selected Linux guard comparisons and observed writes. Distinguish noninvocation, benign tests and narrower observed effects from production frequency or absolute protection.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}

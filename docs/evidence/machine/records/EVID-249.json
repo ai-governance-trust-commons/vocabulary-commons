@@ -1,0 +1,199 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-249",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-249.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-249",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-249",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research — observation 2",
+    "case_id": "CASE-224",
+    "observation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections.",
+    "evidence_standing": "Source-reported case",
+    "evidence_standing_label": "Reported observation",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-212"
+    ],
+    "source_locations": {
+      "SRC-212": "Oversight and comprehension sections"
+    },
+    "limitations": "Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-01. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-224",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "kind": "Source-reported case",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "Research-design decisions attributed to agents rose 16-fold in the examined internal logs, compared with eightfold agent traffic growth, excluding bulk workflows. Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Researchers answered 45% of 266 attempted comprehension questions correctly, and 51% for attempted questions on decisions they rated most important.",
+    "source_ids": [
+      "SRC-212"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-212",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "publisher": "openai.com",
+      "issuing_body": "openai.com",
+      "authors": [
+        "OpenAI"
+      ],
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "publication_date": "2026-12-18",
+      "access_date": "2026-12-19",
+      "locator": "Oversight and comprehension sections",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-01",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Oversight and comprehension sections",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-chaperoning",
+      "name": "Chaperoning",
+      "definition": "The continuing supervisory activity of independently observing consequential behavior, exercising informed judgment, and intervening effectively when appropriate. This requires access, competence, authority, and an actual ability to alter outcomes—not nominal participation or an agent merely stating that an action is inappropriate.",
+      "vocabulary": "Working",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#chaperoning",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-meaningful-human-control",
+      "name": "Meaningful human control",
+      "definition": "A condition in which people retain adequate information, independent judgment, authority, and practical means to redirect consequential activity. A nominal human-in-the-loop approval does not, by itself, demonstrate this capacity.",
+      "vocabulary": "Established",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#meaningful-human-control",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-observability-boundary",
+      "name": "Observability boundary",
+      "definition": "The practical limit of what a given observer or monitoring arrangement can detect, interpret, or causally connect. The limit may be known, partly understood, or itself unrecognized.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#observability-boundary",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-456",
+      "from_id": "EVID-249",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-457",
+      "from_id": "EVID-249",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-458",
+      "from_id": "EVID-249",
+      "to_id": "TERM-meaningful-human-control",
+      "relationship_type": "qualifies",
+      "explanation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}

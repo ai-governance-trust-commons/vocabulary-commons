@@ -1,0 +1,207 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-251",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-251.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-251",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-251",
+    "title": "Open-Source Agent Evaluation Platform",
+    "case_id": "CASE-225",
+    "observation": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage.",
+    "evidence_standing": "Source-reported case",
+    "evidence_standing_label": "Reported observation",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-213",
+      "SRC-214"
+    ],
+    "source_locations": {
+      "SRC-213": "METR release",
+      "SRC-214": "Middleman documentation"
+    },
+    "limitations": "Evaluator-reported architecture and activity. Platform use and planned capabilities leave assurance completeness and intervention efficacy open.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-02. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-225",
+    "title": "Open-Source Agent Evaluation Platform",
+    "kind": "Source-reported case",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage.",
+    "source_ids": [
+      "SRC-213",
+      "SRC-214"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-213",
+      "title": "Open-Source Agent Evaluation Platform",
+      "publisher": "metr.org",
+      "issuing_body": "metr.org",
+      "authors": [
+        "Mischa Spiegelmock"
+      ],
+      "url": "https://metr.org/blog/2026-12-17-hawk/",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "METR release",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-02",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "METR release",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-214",
+      "title": "Middleman documentation",
+      "publisher": "hawk.metr.org",
+      "issuing_body": "hawk.metr.org",
+      "authors": [],
+      "url": "https://hawk.metr.org/infrastructure/middleman/",
+      "publication_date": null,
+      "access_date": "2026-12-19",
+      "locator": "Middleman documentation",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-02",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Middleman documentation",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-assurance-independence",
+      "name": "Assurance independence",
+      "definition": "An evaluator’s practical freedom to obtain necessary evidence, choose evaluation methods, form judgments, and report findings without undue control by the actor or system being evaluated. Separate organizational status alone is insufficient.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#assurance-independence",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-observability-boundary",
+      "name": "Observability boundary",
+      "definition": "The practical limit of what a given observer or monitoring arrangement can detect, interpret, or causally connect. The limit may be known, partly understood, or itself unrecognized.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#observability-boundary",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-462",
+      "from_id": "EVID-251",
+      "to_id": "TERM-assurance-independence",
+      "relationship_type": "qualifies",
+      "explanation": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage. Evaluator-reported architecture and activity. Platform use and planned capabilities leave assurance completeness and intervention efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-463",
+      "from_id": "EVID-251",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage. Evaluator-reported architecture and activity. Platform use and planned capabilities leave assurance completeness and intervention efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}

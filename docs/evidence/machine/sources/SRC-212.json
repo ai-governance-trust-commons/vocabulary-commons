@@ -1,0 +1,66 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/source-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "SRC-212",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-212.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "source": {
+    "id": "SRC-212",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "publisher": "openai.com",
+    "issuing_body": "openai.com",
+    "authors": [
+      "OpenAI"
+    ],
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "publication_date": "2026-12-18",
+    "access_date": "2026-12-19",
+    "locator": "Oversight and comprehension sections",
+    "source_kind": "Public source account",
+    "independence_group": "WR-20261219-01",
+    "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+    "verification": {
+      "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+      "scope": "Oversight and comprehension sections",
+      "review_date": "2026-12-19",
+      "authenticity": "Attributed to the linked source.",
+      "independent_corroboration": "No independent reproduction by the Commons.",
+      "dispute_status": "No comprehensive dispute or retraction clearance.",
+      "dispute_check_date": null,
+      "dispute_check_note": null
+    },
+    "preservation": {
+      "status": "Link-only",
+      "sha256": null,
+      "captured_at": null
+    },
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "relationships": [],
+  "evidence_records": [
+    {
+      "id": "EVID-248",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-248.json"
+    },
+    {
+      "id": "EVID-249",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-249.json"
+    },
+    {
+      "id": "EVID-250",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-250.json"
+    }
+  ]
+}

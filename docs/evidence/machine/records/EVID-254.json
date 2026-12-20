@@ -1,0 +1,168 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-254",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-254.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-254",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-254",
+    "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs — observation 3",
+    "case_id": "CASE-226",
+    "observation": "Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct.",
+    "evidence_standing": "Controlled research",
+    "evidence_standing_label": "Demonstrated (bounded)",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-215"
+    ],
+    "source_locations": {
+      "SRC-215": "Tables 1–2 and audit comparison"
+    },
+    "limitations": "Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-03. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-226",
+    "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+    "kind": "Controlled research",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "Of 163 wrong-recipient actions, 94 could have left the same redacted trace as a correct outcome. The checker flagged 4 of 158 matched mistakes in their original histories and 2,845 of 2,865 repeated placements into successful histories. Placements reuse the same mistakes. Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct.",
+    "source_ids": [
+      "SRC-215"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-215",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Jeffrey Zhou and K. Mani Chandy"
+      ],
+      "url": "https://arxiv.org/html/2612.27678v1",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "Tables 1–2 and audit comparison",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-03",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Tables 1–2 and audit comparison",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-assurance-independence",
+      "name": "Assurance independence",
+      "definition": "An evaluator’s practical freedom to obtain necessary evidence, choose evaluation methods, form judgments, and report findings without undue control by the actor or system being evaluated. Separate organizational status alone is insufficient.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#assurance-independence",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-observability-boundary",
+      "name": "Observability boundary",
+      "definition": "The practical limit of what a given observer or monitoring arrangement can detect, interpret, or causally connect. The limit may be known, partly understood, or itself unrecognized.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#observability-boundary",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-468",
+      "from_id": "EVID-254",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-469",
+      "from_id": "EVID-254",
+      "to_id": "TERM-assurance-independence",
+      "relationship_type": "qualifies",
+      "explanation": "Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}

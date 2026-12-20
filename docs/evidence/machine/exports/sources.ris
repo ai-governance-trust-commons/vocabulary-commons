@@ -2301,3 +2301,140 @@ PY  - 2026
 UR  - https://arxiv.org/abs/2612.06884v1
 N1  - Source ID SRC-211. Publication date as recorded: 2026-12-04. Weekly review 2026-12-12. Source section retained in locator. Source inspection is not independent verification.
 ER  - 
+
+TY  - GEN
+ID  - SRC-212
+TI  - Staying in the loop: Measuring human oversight of agent-mediated AI research
+PB  - openai.com
+AU  - OpenAI
+PY  - 2026
+UR  - https://openai.com/index/human-oversight-of-ai-research/
+N1  - Source ID SRC-212. Publication date as recorded: 2026-12-18. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-213
+TI  - Open-Source Agent Evaluation Platform
+PB  - metr.org
+AU  - Mischa Spiegelmock
+PY  - 2026
+UR  - https://metr.org/blog/2026-12-17-hawk/
+N1  - Source ID SRC-213. Publication date as recorded: 2026-12-17. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-214
+TI  - Middleman documentation
+PB  - hawk.metr.org
+AU  - hawk.metr.org
+UR  - https://hawk.metr.org/infrastructure/middleman/
+N1  - Source ID SRC-214. Publication date as recorded: None. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-215
+TI  - Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs
+PB  - arxiv.org
+AU  - Jeffrey Zhou and K. Mani Chandy
+PY  - 2026
+UR  - https://arxiv.org/html/2612.27678v1
+N1  - Source ID SRC-215. Publication date as recorded: 2026-12-17. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-216
+TI  - Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls
+PB  - arxiv.org
+AU  - Xinhua Xiao
+PY  - 2026
+UR  - https://arxiv.org/abs/2612.22175
+N1  - Source ID SRC-216. Publication date as recorded: 2026-12-17. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-217
+TI  - The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol
+PB  - arxiv.org
+AU  - Xuechun Luo et al.
+PY  - 2026
+UR  - https://arxiv.org/html/2612.25397v1
+N1  - Source ID SRC-217. Publication date as recorded: 2026-12-15. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-218
+TI  - ITDRBench: An Agent in a China Shop
+PB  - arxiv.org
+AU  - Steven Dashevsky et al.
+PY  - 2026
+UR  - https://arxiv.org/html/2612.18871v1
+N1  - Source ID SRC-218. Publication date as recorded: 2026-12-11. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-219
+TI  - From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX
+PB  - arxiv.org
+AU  - Yirui He et al.
+PY  - 2026
+UR  - https://arxiv.org/html/2612.27705v1
+N1  - Source ID SRC-219. Publication date as recorded: 2026-12-16. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-220
+TI  - Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study
+PB  - arxiv.org
+AU  - Samuel Thio et al.
+PY  - 2026
+UR  - https://arxiv.org/html/2612.29127v1
+N1  - Source ID SRC-220. Publication date as recorded: 2026-12-17. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-221
+TI  - Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting
+PB  - doi.org
+AU  - David Autor et al.
+UR  - https://doi.org/10.3386/w35720
+N1  - Source ID SRC-221. Publication date as recorded: None. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-222
+TI  - MIT study summary
+PB  - shapingwork.mit.edu
+AU  - shapingwork.mit.edu
+UR  - https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/
+N1  - Source ID SRC-222. Publication date as recorded: None. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-223
+TI  - Evidence from scaling agents at Anthropic
+PB  - anthropic.com
+AU  - Anthropic
+PY  - 2026
+UR  - https://www.anthropic.com/institute/scaling-agents
+N1  - Source ID SRC-223. Publication date as recorded: 2026-12-15. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-224
+TI  - A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems
+PB  - arxiv.org
+AU  - Thi-Nhung Nguyen et al.
+PY  - 2026
+UR  - https://arxiv.org/abs/2610.21243
+N1  - Source ID SRC-224. Publication date as recorded: 2026-10-15. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 
+
+TY  - GEN
+ID  - SRC-225
+TI  - Expanding our safeguards on AI research
+PB  - anthropic.com
+AU  - Sam McCandlish
+PY  - 2026
+UR  - https://www.anthropic.com/news/expanding-safeguards-ai-research
+N1  - Source ID SRC-225. Publication date as recorded: 2026-12-18. December 19 review. Dates reflect source publication or submission when available. Source inspection is not independent verification.
+ER  - 

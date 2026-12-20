@@ -1,0 +1,168 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-264",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-264.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-264",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-264",
+    "title": "Expanding our safeguards on AI research",
+    "case_id": "CASE-235",
+    "observation": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open.",
+    "evidence_standing": "Source-reported case",
+    "evidence_standing_label": "Reported observation",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-225"
+    ],
+    "source_locations": {
+      "SRC-225": "Anthropic disclosure"
+    },
+    "limitations": "Provider-reported implemented and planned changes. Keep customer impact and downstream efficacy open.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-12. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-235",
+    "title": "Expanding our safeguards on AI research",
+    "kind": "Source-reported case",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open.",
+    "source_ids": [
+      "SRC-225"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-225",
+      "title": "Expanding our safeguards on AI research",
+      "publisher": "anthropic.com",
+      "issuing_body": "anthropic.com",
+      "authors": [
+        "Sam McCandlish"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publication_date": "2026-12-18",
+      "access_date": "2026-12-19",
+      "locator": "Anthropic disclosure",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-12",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Anthropic disclosure",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-organizational-dependency",
+      "name": "Organizational dependency",
+      "definition": "Material reliance by an organization on an AI-enabled capability to conduct operations, make decisions, or sustain service. Consequences depend on alternatives, retained expertise, and capacity to continue or recover without the capability.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#organizational-dependency",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-reference-environment-integrity",
+      "name": "Reference environment integrity",
+      "definition": "The reliability, provenance, completeness, and resistance to manipulation of information used to make operational or assurance judgments, including documents, logs, telemetry, evidence, and monitoring outputs.",
+      "vocabulary": "Extended",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#reference-environment-integrity",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-487",
+      "from_id": "EVID-264",
+      "to_id": "TERM-organizational-dependency",
+      "relationship_type": "qualifies",
+      "explanation": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open. Provider-reported implemented and planned changes. Keep customer impact and downstream efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-488",
+      "from_id": "EVID-264",
+      "to_id": "TERM-reference-environment-integrity",
+      "relationship_type": "qualifies",
+      "explanation": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open. Provider-reported implemented and planned changes. Keep customer impact and downstream efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}
