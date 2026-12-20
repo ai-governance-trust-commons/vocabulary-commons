@@ -1,9 +1,9 @@
 {
   "contract_version": "1.0",
   "machine_release": "0.5.5",
-  "dataset_version": "0.5.6-review.5",
-  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
-  "prepared_at": "2026-12-13T12:10:58.422056+00:00",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "prepared_at": "2026-12-20T12:38:49.230185+00:00",
   "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
   "dataset_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/evidence.json",
   "dataset_schema_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/dataset-v1.schema.json",
@@ -21,9 +21,9 @@
   "glossary_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/data/glossary.json",
   "glossary_schema_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/glossary-v1.schema.json",
   "counts": {
-    "published_evidence": 245,
+    "published_evidence": 262,
     "withdrawal_notices": 2,
-    "source_records": 209,
+    "source_records": 223,
     "founding_terms": 35
   },
   "exports": {

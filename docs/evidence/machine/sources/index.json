@@ -1,6 +1,6 @@
 {
   "contract_version": "1.0",
-  "dataset_version": "0.5.6-review.5",
+  "dataset_version": "0.5.6-review.6",
   "notice": "One source record is not necessarily one independent study or corroborator.",
   "sources": [
     {
@@ -1047,6 +1047,76 @@
       "id": "SRC-211",
       "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-211.json",
       "original_url": "https://arxiv.org/abs/2612.06884v1"
+    },
+    {
+      "id": "SRC-212",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-212.json",
+      "original_url": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    {
+      "id": "SRC-213",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-213.json",
+      "original_url": "https://metr.org/blog/2026-12-17-hawk/"
+    },
+    {
+      "id": "SRC-214",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-214.json",
+      "original_url": "https://hawk.metr.org/infrastructure/middleman/"
+    },
+    {
+      "id": "SRC-215",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-215.json",
+      "original_url": "https://arxiv.org/html/2612.27678v1"
+    },
+    {
+      "id": "SRC-216",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-216.json",
+      "original_url": "https://arxiv.org/abs/2612.22175"
+    },
+    {
+      "id": "SRC-217",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-217.json",
+      "original_url": "https://arxiv.org/html/2612.25397v1"
+    },
+    {
+      "id": "SRC-218",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-218.json",
+      "original_url": "https://arxiv.org/html/2612.18871v1"
+    },
+    {
+      "id": "SRC-219",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-219.json",
+      "original_url": "https://arxiv.org/html/2612.27705v1"
+    },
+    {
+      "id": "SRC-220",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-220.json",
+      "original_url": "https://arxiv.org/html/2612.29127v1"
+    },
+    {
+      "id": "SRC-221",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-221.json",
+      "original_url": "https://doi.org/10.3386/w35720"
+    },
+    {
+      "id": "SRC-222",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-222.json",
+      "original_url": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/"
+    },
+    {
+      "id": "SRC-223",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-223.json",
+      "original_url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "id": "SRC-224",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-224.json",
+      "original_url": "https://arxiv.org/abs/2610.21243"
+    },
+    {
+      "id": "SRC-225",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-225.json",
+      "original_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     }
   ]
 }

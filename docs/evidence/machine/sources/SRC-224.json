@@ -1,0 +1,58 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/source-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "SRC-224",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/sources/SRC-224.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "source": {
+    "id": "SRC-224",
+    "title": "A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems",
+    "publisher": "arxiv.org",
+    "issuing_body": "arxiv.org",
+    "authors": [
+      "Thi-Nhung Nguyen et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.21243",
+    "publication_date": "2026-10-15",
+    "access_date": "2026-12-19",
+    "locator": "Nguyen et al.",
+    "source_kind": "Research paper",
+    "independence_group": "WR-20261219-11",
+    "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+    "verification": {
+      "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+      "scope": "Nguyen et al.",
+      "review_date": "2026-12-19",
+      "authenticity": "Attributed to the linked source.",
+      "independent_corroboration": "No independent reproduction by the Commons.",
+      "dispute_status": "No comprehensive dispute or retraction clearance.",
+      "dispute_check_date": null,
+      "dispute_check_note": null
+    },
+    "preservation": {
+      "status": "Link-only",
+      "sha256": null,
+      "captured_at": null
+    },
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-11. December 20 publication approval. GTP-20261219-023 / W19-03.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "relationships": [],
+  "evidence_records": [
+    {
+      "id": "EVID-263",
+      "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-263.json"
+    }
+  ]
+}

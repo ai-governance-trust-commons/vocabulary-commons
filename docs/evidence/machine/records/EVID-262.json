@@ -1,0 +1,168 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-262",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-262.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-262",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-262",
+    "title": "Evidence from scaling agents at Anthropic — observation 2",
+    "case_id": "CASE-233",
+    "observation": "In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down.",
+    "evidence_standing": "Source-reported case",
+    "evidence_standing_label": "Reported observation",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-223"
+    ],
+    "source_locations": {
+      "SRC-223": "Anthropic operational account"
+    },
+    "limitations": "Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-10. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-233",
+    "title": "Evidence from scaling agents at Anthropic",
+    "kind": "Source-reported case",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "Anthropic reports one internal agent team generated tens of thousands of permission requests in one day and added other agents for administrative work. In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down.",
+    "source_ids": [
+      "SRC-223"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-223",
+      "title": "Evidence from scaling agents at Anthropic",
+      "publisher": "anthropic.com",
+      "issuing_body": "anthropic.com",
+      "authors": [
+        "Anthropic"
+      ],
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "publication_date": "2026-12-15",
+      "access_date": "2026-12-19",
+      "locator": "Anthropic operational account",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-10",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Anthropic operational account",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-chaperoning",
+      "name": "Chaperoning",
+      "definition": "The continuing supervisory activity of independently observing consequential behavior, exercising informed judgment, and intervening effectively when appropriate. This requires access, competence, authority, and an actual ability to alter outcomes—not nominal participation or an agent merely stating that an action is inappropriate.",
+      "vocabulary": "Working",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#chaperoning",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    },
+    {
+      "id": "TERM-feedback-amplification",
+      "name": "Feedback amplification",
+      "definition": "A feedback effect in which an activity and the reactions it generates increase the intensity, reach, amount, or consequences of subsequent activity. Stabilizing or dampening responses may limit or reverse amplification.",
+      "vocabulary": "Established",
+      "claim": "Foundation",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#feedback-amplification",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-483",
+      "from_id": "EVID-262",
+      "to_id": "TERM-feedback-amplification",
+      "relationship_type": "qualifies",
+      "explanation": "In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down. Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-484",
+      "from_id": "EVID-262",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down. Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}

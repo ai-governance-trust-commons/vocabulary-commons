@@ -1,5 +1,5 @@
 {
-  "dataset_version": "0.5.6-review.5",
+  "dataset_version": "0.5.6-review.6",
   "terms": [
     {
       "id": "TERM-ai-enabled-capability",
@@ -299,30 +299,43 @@
         "EVID-130",
         "EVID-133",
         "EVID-154",
-        "EVID-242"
+        "EVID-242",
+        "EVID-251",
+        "EVID-252",
+        "EVID-253",
+        "EVID-254"
       ],
-      "finding_count": 6,
+      "finding_count": 10,
       "source_ids": [
         "SRC-020",
         "SRC-095",
         "SRC-099",
         "SRC-102",
         "SRC-118",
-        "SRC-206"
+        "SRC-206",
+        "SRC-213",
+        "SRC-214",
+        "SRC-215"
       ],
       "recorded_family_ids": [
         "SRC-206",
+        "WR-20261219-02",
+        "WR-20261219-03",
         "https://aiverifyfoundation.sg/ai-assurance/accredited-testers",
         "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring",
         "https://www.aicpa-cima.com/news/article/auditors-meet-urgent-demand-for-ai-assurance-with-new-offering-from-aicpa-and-aiuc",
         "https://www.anthropic.com/news/an-update-on-independent-evaluators",
         "study-internaldeploy"
       ],
-      "recorded_family_count": 6,
+      "recorded_family_count": 8,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-128",
-        "EVID-242"
+        "EVID-242",
+        "EVID-251",
+        "EVID-252",
+        "EVID-253",
+        "EVID-254"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -334,7 +347,11 @@
         ],
         "qualifies": [
           "EVID-128",
-          "EVID-242"
+          "EVID-242",
+          "EVID-251",
+          "EVID-252",
+          "EVID-253",
+          "EVID-254"
         ]
       }
     },
@@ -494,9 +511,17 @@
         "EVID-159",
         "EVID-176",
         "EVID-177",
-        "EVID-203"
+        "EVID-203",
+        "EVID-248",
+        "EVID-249",
+        "EVID-250",
+        "EVID-255",
+        "EVID-257",
+        "EVID-261",
+        "EVID-262",
+        "EVID-263"
       ],
-      "finding_count": 48,
+      "finding_count": 56,
       "source_ids": [
         "SRC-005",
         "SRC-006",
@@ -539,7 +564,12 @@
         "SRC-140",
         "SRC-141",
         "SRC-165",
-        "SRC-186"
+        "SRC-186",
+        "SRC-212",
+        "SRC-216",
+        "SRC-218",
+        "SRC-223",
+        "SRC-224"
       ],
       "recorded_family_ids": [
         "AISI_ASSESS",
@@ -551,6 +581,11 @@
         "OAI_CONTAINMENT",
         "SOCRADAR_INC",
         "TRACEBIT_FACTORY",
+        "WR-20261219-01",
+        "WR-20261219-04",
+        "WR-20261219-06",
+        "WR-20261219-10",
+        "WR-20261219-11",
         "anthropic-employment-2026",
         "anthropic-four-cyber-evals-2026",
         "anthropic-gtg 1002-2025",
@@ -582,7 +617,7 @@
         "study-controllability",
         "study-internaldeploy"
       ],
-      "recorded_family_count": 39,
+      "recorded_family_count": 44,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-005",
@@ -593,7 +628,15 @@
         "EVID-110",
         "EVID-120",
         "EVID-121",
-        "EVID-128"
+        "EVID-128",
+        "EVID-248",
+        "EVID-249",
+        "EVID-250",
+        "EVID-255",
+        "EVID-257",
+        "EVID-261",
+        "EVID-262",
+        "EVID-263"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -649,7 +692,15 @@
           "EVID-110",
           "EVID-120",
           "EVID-121",
-          "EVID-128"
+          "EVID-128",
+          "EVID-248",
+          "EVID-249",
+          "EVID-250",
+          "EVID-255",
+          "EVID-257",
+          "EVID-261",
+          "EVID-262",
+          "EVID-263"
         ]
       }
     },
@@ -662,18 +713,22 @@
         "EVID-126",
         "EVID-170",
         "EVID-175",
-        "EVID-185"
+        "EVID-185",
+        "EVID-260"
       ],
-      "finding_count": 6,
+      "finding_count": 7,
       "source_ids": [
         "SRC-079",
         "SRC-087",
         "SRC-093",
         "SRC-134",
         "SRC-139",
-        "SRC-148"
+        "SRC-148",
+        "SRC-221",
+        "SRC-222"
       ],
       "recorded_family_ids": [
+        "WR-20261219-09",
         "bastani-math-tutoring-2025",
         "brynjolfsson-work",
         "pedersen-2026",
@@ -681,7 +736,7 @@
         "study-bainbridge",
         "study-learning"
       ],
-      "recorded_family_count": 6,
+      "recorded_family_count": 7,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-112",
@@ -689,7 +744,8 @@
         "EVID-126",
         "EVID-170",
         "EVID-175",
-        "EVID-185"
+        "EVID-185",
+        "EVID-260"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -699,7 +755,8 @@
           "EVID-126",
           "EVID-170",
           "EVID-175",
-          "EVID-185"
+          "EVID-185",
+          "EVID-260"
         ]
       }
     },
@@ -1049,22 +1106,30 @@
       "id": "TERM-distributed-adaptive-control-environment",
       "name": "Distributed adaptive control environment",
       "finding_ids": [
-        "EVID-169"
+        "EVID-169",
+        "EVID-263"
       ],
-      "finding_count": 1,
+      "finding_count": 2,
       "source_ids": [
-        "SRC-133"
+        "SRC-133",
+        "SRC-224"
       ],
       "recorded_family_ids": [
+        "WR-20261219-11",
         "rasmussen-1997"
       ],
-      "recorded_family_count": 1,
+      "recorded_family_count": 2,
       "sources_without_family": [],
-      "qualifying_finding_ids": [],
+      "qualifying_finding_ids": [
+        "EVID-263"
+      ],
       "challenging_finding_ids": [],
       "relationships": {
         "illustrates": [
           "EVID-169"
+        ],
+        "qualifies": [
+          "EVID-263"
         ]
       }
     },
@@ -1171,26 +1236,32 @@
         "EVID-164",
         "EVID-165",
         "EVID-166",
-        "EVID-167"
+        "EVID-167",
+        "EVID-261",
+        "EVID-262"
       ],
-      "finding_count": 4,
+      "finding_count": 6,
       "source_ids": [
         "SRC-128",
         "SRC-129",
         "SRC-130",
-        "SRC-131"
+        "SRC-131",
+        "SRC-223"
       ],
       "recorded_family_ids": [
+        "WR-20261219-10",
         "chaney-2018",
         "ensign-2018",
         "lum-isaac-2016",
         "perdomo-2020"
       ],
-      "recorded_family_count": 4,
+      "recorded_family_count": 5,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-165",
-        "EVID-167"
+        "EVID-167",
+        "EVID-261",
+        "EVID-262"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -1200,7 +1271,9 @@
         ],
         "qualifies": [
           "EVID-165",
-          "EVID-167"
+          "EVID-167",
+          "EVID-261",
+          "EVID-262"
         ]
       }
     },
@@ -1222,9 +1295,10 @@
         "EVID-087",
         "EVID-122",
         "EVID-123",
-        "EVID-195"
+        "EVID-195",
+        "EVID-256"
       ],
-      "finding_count": 15,
+      "finding_count": 16,
       "source_ids": [
         "SRC-023",
         "SRC-024",
@@ -1238,7 +1312,8 @@
         "SRC-089",
         "SRC-090",
         "SRC-152",
-        "SRC-186"
+        "SRC-186",
+        "SRC-217"
       ],
       "recorded_family_ids": [
         "AISI_ASSESS",
@@ -1248,17 +1323,19 @@
         "NOR_SUBVERSION",
         "OAI_AUSTRALIA",
         "OAI_ROLLING",
+        "WR-20261219-05",
         "anthropic-four-cyber-evals-2026",
         "anthropic-unintended-actions-oct 2026",
         "binance-2026-10-29",
         "study-ecology",
         "study-haig"
       ],
-      "recorded_family_count": 12,
+      "recorded_family_count": 13,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-122",
-        "EVID-123"
+        "EVID-123",
+        "EVID-256"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -1279,7 +1356,8 @@
         ],
         "qualifies": [
           "EVID-122",
-          "EVID-123"
+          "EVID-123",
+          "EVID-256"
         ]
       }
     },
@@ -1355,19 +1433,23 @@
       "name": "Human–AI mutual adaptation",
       "finding_ids": [
         "EVID-168",
-        "EVID-178"
+        "EVID-178",
+        "EVID-259"
       ],
-      "finding_count": 2,
+      "finding_count": 3,
       "source_ids": [
-        "SRC-132"
+        "SRC-132",
+        "SRC-220"
       ],
       "recorded_family_ids": [
+        "WR-20261219-08",
         "nikolaidis-adaptation"
       ],
-      "recorded_family_count": 1,
+      "recorded_family_count": 2,
       "sources_without_family": [],
       "qualifying_finding_ids": [
-        "EVID-178"
+        "EVID-178",
+        "EVID-259"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -1375,7 +1457,8 @@
           "EVID-168"
         ],
         "qualifies": [
-          "EVID-178"
+          "EVID-178",
+          "EVID-259"
         ]
       }
     },
@@ -1486,9 +1569,14 @@
         "EVID-122",
         "EVID-145",
         "EVID-149",
-        "EVID-187"
+        "EVID-187",
+        "EVID-248",
+        "EVID-249",
+        "EVID-250",
+        "EVID-258",
+        "EVID-259"
       ],
-      "finding_count": 11,
+      "finding_count": 16,
       "source_ids": [
         "SRC-016",
         "SRC-017",
@@ -1500,11 +1588,17 @@
         "SRC-089",
         "SRC-111",
         "SRC-114",
-        "SRC-150"
+        "SRC-150",
+        "SRC-212",
+        "SRC-219",
+        "SRC-220"
       ],
       "recorded_family_ids": [
         "I_HITL",
         "OAI_TEST_WALLET",
+        "WR-20261219-01",
+        "WR-20261219-07",
+        "WR-20261219-08",
         "anthropic-unintended-actions-oct 2026",
         "bucinca-cognitive-forcing-2021",
         "gaube-advice-source-label-2021",
@@ -1515,7 +1609,7 @@
         "vaccaro-human-ai-meta-analysis-2024",
         "vasconcelos-explanations-overreliance-2023"
       ],
-      "recorded_family_count": 11,
+      "recorded_family_count": 14,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-018",
@@ -1525,7 +1619,12 @@
         "EVID-110",
         "EVID-121",
         "EVID-122",
-        "EVID-187"
+        "EVID-187",
+        "EVID-248",
+        "EVID-249",
+        "EVID-250",
+        "EVID-258",
+        "EVID-259"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -1542,7 +1641,12 @@
           "EVID-110",
           "EVID-121",
           "EVID-122",
-          "EVID-187"
+          "EVID-187",
+          "EVID-248",
+          "EVID-249",
+          "EVID-250",
+          "EVID-258",
+          "EVID-259"
         ]
       }
     },
@@ -1706,9 +1810,17 @@
         "EVID-192",
         "EVID-193",
         "EVID-194",
-        "EVID-200"
+        "EVID-200",
+        "EVID-248",
+        "EVID-249",
+        "EVID-250",
+        "EVID-251",
+        "EVID-252",
+        "EVID-253",
+        "EVID-254",
+        "EVID-258"
       ],
-      "finding_count": 59,
+      "finding_count": 67,
       "source_ids": [
         "SRC-009",
         "SRC-011",
@@ -1765,7 +1877,12 @@
         "SRC-155",
         "SRC-156",
         "SRC-157",
-        "SRC-162"
+        "SRC-162",
+        "SRC-212",
+        "SRC-213",
+        "SRC-214",
+        "SRC-215",
+        "SRC-219"
       ],
       "recorded_family_ids": [
         "AISI_ASSESS",
@@ -1783,6 +1900,10 @@
         "UNIT42_BUGSTER",
         "VENDOR_LITELLM",
         "WIKIMEDIA_ACTIVITY",
+        "WR-20261219-01",
+        "WR-20261219-02",
+        "WR-20261219-03",
+        "WR-20261219-07",
         "anthropic-automated-em-search-2026",
         "anthropic-four-cyber-evals-2026",
         "anthropic-opus 55-launch",
@@ -1824,7 +1945,7 @@
         "study-selfreplication",
         "wiz-artex-oct 2026"
       ],
-      "recorded_family_count": 55,
+      "recorded_family_count": 59,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-011",
@@ -1843,7 +1964,15 @@
         "EVID-127",
         "EVID-128",
         "EVID-181",
-        "EVID-194"
+        "EVID-194",
+        "EVID-248",
+        "EVID-249",
+        "EVID-250",
+        "EVID-251",
+        "EVID-252",
+        "EVID-253",
+        "EVID-254",
+        "EVID-258"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -1908,7 +2037,15 @@
           "EVID-127",
           "EVID-128",
           "EVID-181",
-          "EVID-194"
+          "EVID-194",
+          "EVID-248",
+          "EVID-249",
+          "EVID-250",
+          "EVID-251",
+          "EVID-252",
+          "EVID-253",
+          "EVID-254",
+          "EVID-258"
         ]
       }
     },
@@ -1958,26 +2095,30 @@
         "EVID-088",
         "EVID-112",
         "EVID-123",
-        "EVID-132"
+        "EVID-132",
+        "EVID-264"
       ],
-      "finding_count": 4,
+      "finding_count": 5,
       "source_ids": [
         "SRC-056",
         "SRC-079",
         "SRC-090",
-        "SRC-101"
+        "SRC-101",
+        "SRC-225"
       ],
       "recorded_family_ids": [
+        "WR-20261219-12",
         "https://blogs.microsoft.com/on-the-issues/2026/09/22/disrupting-eviltokens-the-ai-chatbot-built-for-cybercrime",
         "https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report",
         "study-arxiv-2608.08601",
         "study-ecology"
       ],
-      "recorded_family_count": 4,
+      "recorded_family_count": 5,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-112",
-        "EVID-123"
+        "EVID-123",
+        "EVID-264"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -1987,7 +2128,8 @@
         ],
         "qualifies": [
           "EVID-112",
-          "EVID-123"
+          "EVID-123",
+          "EVID-264"
         ]
       }
     },
@@ -2003,9 +2145,10 @@
         "EVID-147",
         "EVID-148",
         "EVID-185",
-        "EVID-186"
+        "EVID-186",
+        "EVID-257"
       ],
-      "finding_count": 9,
+      "finding_count": 10,
       "source_ids": [
         "SRC-002",
         "SRC-003",
@@ -2016,11 +2159,13 @@
         "SRC-112",
         "SRC-113",
         "SRC-148",
-        "SRC-149"
+        "SRC-149",
+        "SRC-218"
       ],
       "recorded_family_ids": [
         "IRREGULAR_GLM53",
         "OAI_SERVER_SECRETS",
+        "WR-20261219-06",
         "anthropic-unintended-actions-oct 2026",
         "bastani-math-tutoring-2025",
         "dellacqua-jagged-frontier-2023-2026",
@@ -2029,12 +2174,13 @@
         "study-hallucinate",
         "study-learning"
       ],
-      "recorded_family_count": 9,
+      "recorded_family_count": 10,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-107",
         "EVID-126",
-        "EVID-129"
+        "EVID-129",
+        "EVID-257"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -2051,7 +2197,8 @@
         "qualifies": [
           "EVID-107",
           "EVID-126",
-          "EVID-129"
+          "EVID-129",
+          "EVID-257"
         ]
       }
     },
@@ -2162,9 +2309,12 @@
         "EVID-147",
         "EVID-182",
         "EVID-183",
-        "EVID-191"
+        "EVID-191",
+        "EVID-255",
+        "EVID-256",
+        "EVID-264"
       ],
-      "finding_count": 20,
+      "finding_count": 23,
       "source_ids": [
         "SRC-010",
         "SRC-015",
@@ -2185,7 +2335,10 @@
         "SRC-112",
         "SRC-145",
         "SRC-146",
-        "SRC-154"
+        "SRC-154",
+        "SRC-216",
+        "SRC-217",
+        "SRC-225"
       ],
       "recorded_family_ids": [
         "IRREGULAR_GLM53",
@@ -2193,6 +2346,9 @@
         "REDWOOD_SCE",
         "VENDOR_LITELLM",
         "WIKIMEDIA_ACTIVITY",
+        "WR-20261219-04",
+        "WR-20261219-05",
+        "WR-20261219-12",
         "anthropic-four-cyber-evals-2026",
         "anthropic-unintended-actions-oct 2026",
         "era-greeter-flowise-2026",
@@ -2209,12 +2365,15 @@
         "study-arxiv-2609.23226",
         "study-arxiv-2610.02036"
       ],
-      "recorded_family_count": 20,
+      "recorded_family_count": 23,
       "sources_without_family": [],
       "qualifying_finding_ids": [
         "EVID-099",
         "EVID-106",
-        "EVID-183"
+        "EVID-183",
+        "EVID-255",
+        "EVID-256",
+        "EVID-264"
       ],
       "challenging_finding_ids": [],
       "relationships": {
@@ -2240,7 +2399,10 @@
         "qualifies": [
           "EVID-099",
           "EVID-106",
-          "EVID-183"
+          "EVID-183",
+          "EVID-255",
+          "EVID-256",
+          "EVID-264"
         ]
       }
     },
@@ -2507,15 +2669,15 @@
     "terms": 35,
     "terms_with_links": 34,
     "terms_without_links": 1,
-    "terms_with_one_recorded_family": 5,
-    "public_findings": 245,
-    "findings_with_term_links": 196,
+    "terms_with_one_recorded_family": 3,
+    "public_findings": 262,
+    "findings_with_term_links": 213,
     "findings_without_term_links": 49,
     "withdrawal_notices": 2
   },
   "format_version": "1.0",
   "coverage_presentation_version": "0.5.6",
-  "dataset_sha256": "620c329bfc982f9e0e82fbdd80fa6c88748ea61a91aa698d4d1cb02aef488a10",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
   "basis": "Explicit evidence-to-term relationships in the current published dataset. Withdrawals excluded. Counts describe recorded curation, not truth, completeness or independence.",
   "family_method": "Distinct recorded independence_group values across all sources cited by each term’s linked findings. Missing groups are disclosed separately; source-dependency relationships may identify further dependence.",
   "source_dataset_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/evidence.json"

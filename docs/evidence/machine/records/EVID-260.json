@@ -1,0 +1,176 @@
+{
+  "$schema": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/schemas/record-bundle-v1.schema.json",
+  "contract_version": "1.0",
+  "machine_release": "0.5.5",
+  "dataset_version": "0.5.6-review.6",
+  "dataset_sha256": "5436a1ef0d4ea86bdbf586ae7702a16917023cc80cc6d655a354c6fa7bd53589",
+  "id": "EVID-260",
+  "url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/records/EVID-260.json",
+  "human_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/#EVID-260",
+  "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
+  "rights_url": "https://ai-governance-trust-commons.github.io/vocabulary-commons/evidence/machine/rights.json",
+  "status": "provisionally_published",
+  "evidence": {
+    "id": "EVID-260",
+    "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+    "case_id": "CASE-232",
+    "observation": "In a three-month randomized trial of 133 patent lawyers, assisted drafting improved. Unaided gains at follow-up were concentrated among senior lawyers, with no average gain among juniors.",
+    "evidence_standing": "Controlled research",
+    "evidence_standing_label": "Demonstrated (bounded)",
+    "glossary_fit": "Bounded evidence. Founding definitions retained.",
+    "source_ids": [
+      "SRC-221",
+      "SRC-222"
+    ],
+    "source_locations": {
+      "SRC-221": "NBER working paper",
+      "SRC-222": "MIT study summary"
+    },
+    "limitations": "One occupation and a short follow-up. Revised October working paper first issued in September. The authors disclose direct study-cost funding by Google.",
+    "open_questions": "",
+    "keywords": [],
+    "support_assessment": "WR-20261219-09. See attributed sources and limitations.",
+    "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+    "publication_status": "Provisional",
+    "verification_status": "No independent reproduction by the Commons.",
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "case": {
+    "id": "CASE-232",
+    "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+    "kind": "Controlled research",
+    "event_date": null,
+    "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+    "summary": "In a three-month randomized trial of 133 patent lawyers, assisted drafting improved. Unaided gains at follow-up were concentrated among senior lawyers, with no average gain among juniors.",
+    "source_ids": [
+      "SRC-221",
+      "SRC-222"
+    ],
+    "publication_record": {
+      "status": "Provisionally published",
+      "prepared_by": "Mike — AI assistant",
+      "authority_policy_id": "POLICY-001",
+      "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+      "date": "2026-12-20T12:38:35+00:00"
+    }
+  },
+  "sources": [
+    {
+      "id": "SRC-221",
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "publisher": "doi.org",
+      "issuing_body": "doi.org",
+      "authors": [
+        "David Autor et al."
+      ],
+      "url": "https://doi.org/10.3386/w35720",
+      "publication_date": null,
+      "access_date": "2026-12-19",
+      "locator": "NBER working paper",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-09",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "NBER working paper",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-222",
+      "title": "MIT study summary",
+      "publisher": "shapingwork.mit.edu",
+      "issuing_body": "shapingwork.mit.edu",
+      "authors": [],
+      "url": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/",
+      "publication_date": null,
+      "access_date": "2026-12-19",
+      "locator": "MIT study summary",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-09",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "MIT study summary",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "TERM-competency-decay",
+      "name": "Competency decay",
+      "definition": "A decline in the human or organizational expertise needed to perform, verify, contest, or recover work that is repeatedly delegated to AI-enabled systems. It is especially consequential when skills needed for independent judgment are lost.",
+      "vocabulary": "Extended",
+      "claim": "Indicated",
+      "url": "https://github.com/ai-governance-trust-commons/vocabulary-commons/blob/2110ded184e2273d207367eb6eb909582fb934bf/FOUNDING_GLOSSARY_v1.0.2.md#competency-decay",
+      "baseline": "v1.0.2",
+      "blob_sha": "2e5a19de39653dac037b1c568f4c654870e911ba",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "Not recorded",
+        "date": "2026-10-30T22:52:57.829686+00:00"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-480",
+      "from_id": "EVID-260",
+      "to_id": "TERM-competency-decay",
+      "relationship_type": "qualifies",
+      "explanation": "In a three-month randomized trial of 133 patent lawyers, assisted drafting improved. Unaided gains at follow-up were concentrated among senior lawyers, with no average gain among juniors. One occupation and a short follow-up. Revised October working paper first issued in September. The authors disclose direct study-cost funding by Google.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    }
+  ],
+  "source_dependencies": [],
+  "withdrawal": null
+}

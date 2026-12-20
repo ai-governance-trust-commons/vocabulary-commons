@@ -2,8 +2,8 @@
   "format_version": "1.0",
   "title": "Vocabulary Commons Evidence Library",
   "status": "Provisional public evidence collection",
-  "dataset_version": "0.5.6-review.5",
-  "generated_at": "2026-12-13T12:10:58+00:00",
+  "dataset_version": "0.5.6-review.6",
+  "generated_at": "2026-12-20T12:38:35+00:00",
   "notice": "Provisional collection. Records identify reported findings and their limits. The Commons has not independently verified the underlying claims; inclusion is not endorsement.",
   "sources": [
     {
@@ -8092,6 +8092,534 @@
         "individual_human_review": "Weekly review 2026-12-12. December 13 authorization for the combined release. Record reference GTP-20261212-010.",
         "date": "2026-12-13T12:10:58+00:00"
       }
+    },
+    {
+      "id": "SRC-212",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "publisher": "openai.com",
+      "issuing_body": "openai.com",
+      "authors": [
+        "OpenAI"
+      ],
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "publication_date": "2026-12-18",
+      "access_date": "2026-12-19",
+      "locator": "Oversight and comprehension sections",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-01",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Oversight and comprehension sections",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-213",
+      "title": "Open-Source Agent Evaluation Platform",
+      "publisher": "metr.org",
+      "issuing_body": "metr.org",
+      "authors": [
+        "Mischa Spiegelmock"
+      ],
+      "url": "https://metr.org/blog/2026-12-17-hawk/",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "METR release",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-02",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "METR release",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-214",
+      "title": "Middleman documentation",
+      "publisher": "hawk.metr.org",
+      "issuing_body": "hawk.metr.org",
+      "authors": [],
+      "url": "https://hawk.metr.org/infrastructure/middleman/",
+      "publication_date": null,
+      "access_date": "2026-12-19",
+      "locator": "Middleman documentation",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-02",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Middleman documentation",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-215",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Jeffrey Zhou and K. Mani Chandy"
+      ],
+      "url": "https://arxiv.org/html/2612.27678v1",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "Tables 1–2 and audit comparison",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-03",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Tables 1–2 and audit comparison",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-216",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Xinhua Xiao"
+      ],
+      "url": "https://arxiv.org/abs/2612.22175",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "Version 2 abstract and methods",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-04",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Version 2 abstract and methods",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-217",
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Xuechun Luo et al."
+      ],
+      "url": "https://arxiv.org/html/2612.25397v1",
+      "publication_date": "2026-12-15",
+      "access_date": "2026-12-19",
+      "locator": "Luo et al., §§4–5 and Table 4",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-05",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Luo et al., §§4–5 and Table 4",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-05. December 20 publication approval. GTP-20261217-001.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-218",
+      "title": "ITDRBench: An Agent in a China Shop",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Steven Dashevsky et al."
+      ],
+      "url": "https://arxiv.org/html/2612.18871v1",
+      "publication_date": "2026-12-11",
+      "access_date": "2026-12-19",
+      "locator": "ITDRBench, handoff outcomes and Table 26",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-06",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "ITDRBench, handoff outcomes and Table 26",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-06. December 20 publication approval. GTP-20261214-002.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-219",
+      "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Yirui He et al."
+      ],
+      "url": "https://arxiv.org/html/2612.27705v1",
+      "publication_date": "2026-12-16",
+      "access_date": "2026-12-19",
+      "locator": "AGENTBOX, §§ IV and V-B/C",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-07",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "AGENTBOX, §§ IV and V-B/C",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-07. December 20 publication approval. GTP-20261219-016–018.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-220",
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Samuel Thio et al."
+      ],
+      "url": "https://arxiv.org/html/2612.29127v1",
+      "publication_date": "2026-12-17",
+      "access_date": "2026-12-19",
+      "locator": "Thio et al., results and limitations",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-08",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Thio et al., results and limitations",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-08. December 20 publication approval. GTP-20261219-005.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-221",
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "publisher": "doi.org",
+      "issuing_body": "doi.org",
+      "authors": [
+        "David Autor et al."
+      ],
+      "url": "https://doi.org/10.3386/w35720",
+      "publication_date": null,
+      "access_date": "2026-12-19",
+      "locator": "NBER working paper",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-09",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "NBER working paper",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-222",
+      "title": "MIT study summary",
+      "publisher": "shapingwork.mit.edu",
+      "issuing_body": "shapingwork.mit.edu",
+      "authors": [],
+      "url": "https://shapingwork.mit.edu/research/does-ai-assistance-enhance-or-erode-expertise-evidence-from-a-three-month-field-experiment-in-patent-drafting/",
+      "publication_date": null,
+      "access_date": "2026-12-19",
+      "locator": "MIT study summary",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-09",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "MIT study summary",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-223",
+      "title": "Evidence from scaling agents at Anthropic",
+      "publisher": "anthropic.com",
+      "issuing_body": "anthropic.com",
+      "authors": [
+        "Anthropic"
+      ],
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "publication_date": "2026-12-15",
+      "access_date": "2026-12-19",
+      "locator": "Anthropic operational account",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-10",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Anthropic operational account",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-224",
+      "title": "A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems",
+      "publisher": "arxiv.org",
+      "issuing_body": "arxiv.org",
+      "authors": [
+        "Thi-Nhung Nguyen et al."
+      ],
+      "url": "https://arxiv.org/abs/2610.21243",
+      "publication_date": "2026-10-15",
+      "access_date": "2026-12-19",
+      "locator": "Nguyen et al.",
+      "source_kind": "Research paper",
+      "independence_group": "WR-20261219-11",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Nguyen et al.",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-11. December 20 publication approval. GTP-20261219-023 / W19-03.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "SRC-225",
+      "title": "Expanding our safeguards on AI research",
+      "publisher": "anthropic.com",
+      "issuing_body": "anthropic.com",
+      "authors": [
+        "Sam McCandlish"
+      ],
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publication_date": "2026-12-18",
+      "access_date": "2026-12-19",
+      "locator": "Anthropic disclosure",
+      "source_kind": "Public source account",
+      "independence_group": "WR-20261219-12",
+      "version_note": "December 19 review. Dates reflect source publication or submission when available.",
+      "verification": {
+        "status": "Source checked for the December 19 review. No independent reproduction by the Commons.",
+        "scope": "Anthropic disclosure",
+        "review_date": "2026-12-19",
+        "authenticity": "Attributed to the linked source.",
+        "independent_corroboration": "No independent reproduction by the Commons.",
+        "dispute_status": "No comprehensive dispute or retraction clearance.",
+        "dispute_check_date": null,
+        "dispute_check_note": null
+      },
+      "preservation": {
+        "status": "Link-only",
+        "sha256": null,
+        "captured_at": null
+      },
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
     }
   ],
   "cases": [
@@ -12093,6 +12621,224 @@
         "authority_policy_id": "POLICY-001",
         "individual_human_review": "Weekly review 2026-12-12. December 13 authorization for the combined release. Record reference GTP-20261212-010.",
         "date": "2026-12-13T12:10:58+00:00"
+      }
+    },
+    {
+      "id": "CASE-224",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "kind": "Source-reported case",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "Research-design decisions attributed to agents rose 16-fold in the examined internal logs, compared with eightfold agent traffic growth, excluding bulk workflows. Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Researchers answered 45% of 266 attempted comprehension questions correctly, and 51% for attempted questions on decisions they rated most important.",
+      "source_ids": [
+        "SRC-212"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-225",
+      "title": "Open-Source Agent Evaluation Platform",
+      "kind": "Source-reported case",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage.",
+      "source_ids": [
+        "SRC-213",
+        "SRC-214"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-226",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "Of 163 wrong-recipient actions, 94 could have left the same redacted trace as a correct outcome. The checker flagged 4 of 158 matched mistakes in their original histories and 2,845 of 2,865 repeated placements into successful histories. Placements reuse the same mistakes. Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct.",
+      "source_ids": [
+        "SRC-215"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-227",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks.",
+      "source_ids": [
+        "SRC-216"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-228",
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "Under modeled stored approvals, 6,306 of 21,902 resolvable tool changes accepted an input beyond the stored definition. Fresh approval provided a constructive comparison under the study conditions.",
+      "source_ids": [
+        "SRC-217"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-05. December 20 publication approval. GTP-20261217-001.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-229",
+      "title": "ITDRBench: An Agent in a China Shop",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "In the simulated ITDRBench environment, protected services degraded following 46 of 165 evaluated handoffs by the leading configurations. The study includes a conventional-response comparison that maintained legitimate services.",
+      "source_ids": [
+        "SRC-218"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-06. December 20 publication approval. GTP-20261214-002.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-230",
+      "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX",
+      "kind": "Source-reported case",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "The AGENTBOX deployment team reports that work resumed after an engineer resolved a specification mismatch and the workflow produced a pull request. Interventions were documented in 8 of 21 selected requirements with planned review excluded.",
+      "source_ids": [
+        "SRC-219"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-07. December 20 publication approval. GTP-20261219-016–018.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-231",
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "In a randomized crossover using written vignettes, 58% of assistant-condition answers were fully correct versus 46% for manual search, and 3.3% versus 7.6% were rated unsafe. A timing fault left time missing for 46% of answers.",
+      "source_ids": [
+        "SRC-220"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-08. December 20 publication approval. GTP-20261219-005.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-232",
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "In a three-month randomized trial of 133 patent lawyers, assisted drafting improved. Unaided gains at follow-up were concentrated among senior lawyers, with no average gain among juniors.",
+      "source_ids": [
+        "SRC-221",
+        "SRC-222"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-233",
+      "title": "Evidence from scaling agents at Anthropic",
+      "kind": "Source-reported case",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "Anthropic reports one internal agent team generated tens of thousands of permission requests in one day and added other agents for administrative work. In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down.",
+      "source_ids": [
+        "SRC-223"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-234",
+      "title": "A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems",
+      "kind": "Controlled research",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "The authors report a controlled comparison of distributed coordination that distinguished monitoring, intervention and fulfillment. Their Responsibility-Centered Coordination Mechanism links delegation to retained upstream commitments.",
+      "source_ids": [
+        "SRC-224"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-11. December 20 publication approval. GTP-20261219-023 / W19-03.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "CASE-235",
+      "title": "Expanding our safeguards on AI research",
+      "kind": "Source-reported case",
+      "event_date": null,
+      "event_date_precision": "Source date is separate from event date. Exact event date not established here.",
+      "summary": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open.",
+      "source_ids": [
+        "SRC-225"
+      ],
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
       }
     }
   ],
@@ -19930,6 +20676,503 @@
         "individual_human_review": "Weekly review 2026-12-12. December 13 authorization for the combined release. Record reference GTP-20261212-010.",
         "date": "2026-12-13T12:10:58+00:00"
       }
+    },
+    {
+      "id": "EVID-248",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research — observation 1",
+      "case_id": "CASE-224",
+      "observation": "Research-design decisions attributed to agents rose 16-fold in the examined internal logs, compared with eightfold agent traffic growth, excluding bulk workflows.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-212"
+      ],
+      "source_locations": {
+        "SRC-212": "Oversight and comprehension sections"
+      },
+      "limitations": "Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-01. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-249",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research — observation 2",
+      "case_id": "CASE-224",
+      "observation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-212"
+      ],
+      "source_locations": {
+        "SRC-212": "Oversight and comprehension sections"
+      },
+      "limitations": "Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-01. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-250",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research — observation 3",
+      "case_id": "CASE-224",
+      "observation": "Researchers answered 45% of 266 attempted comprehension questions correctly, and 51% for attempted questions on decisions they rated most important.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-212"
+      ],
+      "source_locations": {
+        "SRC-212": "Oversight and comprehension sections"
+      },
+      "limitations": "Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-01. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-251",
+      "title": "Open-Source Agent Evaluation Platform",
+      "case_id": "CASE-225",
+      "observation": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-213",
+        "SRC-214"
+      ],
+      "source_locations": {
+        "SRC-213": "METR release",
+        "SRC-214": "Middleman documentation"
+      },
+      "limitations": "Evaluator-reported architecture and activity. Platform use and planned capabilities leave assurance completeness and intervention efficacy open.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-02. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-252",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs — observation 1",
+      "case_id": "CASE-226",
+      "observation": "Of 163 wrong-recipient actions, 94 could have left the same redacted trace as a correct outcome.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-215"
+      ],
+      "source_locations": {
+        "SRC-215": "Tables 1–2 and audit comparison"
+      },
+      "limitations": "Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-03. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-253",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs — observation 2",
+      "case_id": "CASE-226",
+      "observation": "The checker flagged 4 of 158 matched mistakes in their original histories and 2,845 of 2,865 repeated placements into successful histories. Placements reuse the same mistakes.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-215"
+      ],
+      "source_locations": {
+        "SRC-215": "Tables 1–2 and audit comparison"
+      },
+      "limitations": "Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-03. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-254",
+      "title": "Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs — observation 3",
+      "case_id": "CASE-226",
+      "observation": "Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-215"
+      ],
+      "source_locations": {
+        "SRC-215": "Tables 1–2 and audit comparison"
+      },
+      "limitations": "Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-03. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-255",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "case_id": "CASE-227",
+      "observation": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-216"
+      ],
+      "source_locations": {
+        "SRC-216": "Version 2 abstract and methods"
+      },
+      "limitations": "Version 2 selected Linux guard comparisons and observed writes. Distinguish noninvocation, benign tests and narrower observed effects from production frequency or absolute protection.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-04. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-256",
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "case_id": "CASE-228",
+      "observation": "Under modeled stored approvals, 6,306 of 21,902 resolvable tool changes accepted an input beyond the stored definition. Fresh approval provided a constructive comparison under the study conditions.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-217"
+      ],
+      "source_locations": {
+        "SRC-217": "Luo et al., §§4–5 and Table 4"
+      },
+      "limitations": "Changes rather than users or incidents. Preserve concentration, repeated edits, modeled approvals and the cost of reapproval.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-05. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-05. December 20 publication approval. GTP-20261217-001.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-257",
+      "title": "ITDRBench: An Agent in a China Shop",
+      "case_id": "CASE-229",
+      "observation": "In the simulated ITDRBench environment, protected services degraded following 46 of 165 evaluated handoffs by the leading configurations. The study includes a conventional-response comparison that maintained legitimate services.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-218"
+      ],
+      "source_locations": {
+        "SRC-218": "ITDRBench, handoff outcomes and Table 26"
+      },
+      "limitations": "Simulated enterprise, selected configurations and tasks. No production failure rate or general comparator superiority.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-06. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-06. December 20 publication approval. GTP-20261214-002.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-258",
+      "title": "From Heterogeneous Agents to Production Workflows: Designing and Deploying AGENTBOX",
+      "case_id": "CASE-230",
+      "observation": "The AGENTBOX deployment team reports that work resumed after an engineer resolved a specification mismatch and the workflow produced a pull request. Interventions were documented in 8 of 21 selected requirements with planned review excluded.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-219"
+      ],
+      "source_locations": {
+        "SRC-219": "AGENTBOX, §§ IV and V-B/C"
+      },
+      "limitations": "Operator-reported selected production work. Some handoffs inferred and confirmations incompletely logged. Telemetry attribution remains unresolved, and a pull request does not establish unsupervised release.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-07. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-07. December 20 publication approval. GTP-20261219-016–018.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-259",
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "case_id": "CASE-231",
+      "observation": "In a randomized crossover using written vignettes, 58% of assistant-condition answers were fully correct versus 46% for manual search, and 3.3% versus 7.6% were rated unsafe. A timing fault left time missing for 46% of answers.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-220"
+      ],
+      "source_locations": {
+        "SRC-220": "Thio et al., results and limitations"
+      },
+      "limitations": "Written scenarios and incomplete timing data. Clinicians retained decision responsibility. Patient outcomes and realized ROI remain unmeasured.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-08. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-08. December 20 publication approval. GTP-20261219-005.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-260",
+      "title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+      "case_id": "CASE-232",
+      "observation": "In a three-month randomized trial of 133 patent lawyers, assisted drafting improved. Unaided gains at follow-up were concentrated among senior lawyers, with no average gain among juniors.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-221",
+        "SRC-222"
+      ],
+      "source_locations": {
+        "SRC-221": "NBER working paper",
+        "SRC-222": "MIT study summary"
+      },
+      "limitations": "One occupation and a short follow-up. Revised October working paper first issued in September. The authors disclose direct study-cost funding by Google.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-09. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-261",
+      "title": "Evidence from scaling agents at Anthropic — observation 1",
+      "case_id": "CASE-233",
+      "observation": "Anthropic reports one internal agent team generated tens of thousands of permission requests in one day and added other agents for administrative work.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-223"
+      ],
+      "source_locations": {
+        "SRC-223": "Anthropic operational account"
+      },
+      "limitations": "Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-10. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-262",
+      "title": "Evidence from scaling agents at Anthropic — observation 2",
+      "case_id": "CASE-233",
+      "observation": "In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-223"
+      ],
+      "source_locations": {
+        "SRC-223": "Anthropic operational account"
+      },
+      "limitations": "Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-10. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-263",
+      "title": "A Responsibility-Centered Coordination Mechanism for Decentralized Multi-Agent Systems",
+      "case_id": "CASE-234",
+      "observation": "The authors report a controlled comparison of distributed coordination that distinguished monitoring, intervention and fulfillment. Their Responsibility-Centered Coordination Mechanism links delegation to retained upstream commitments.",
+      "evidence_standing": "Controlled research",
+      "evidence_standing_label": "Demonstrated (bounded)",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-224"
+      ],
+      "source_locations": {
+        "SRC-224": "Nguyen et al."
+      },
+      "limitations": "Author-defined benchmark and research protocol. Institutional accountability and operational generalization remain open.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-11. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-11. December 20 publication approval. GTP-20261219-023 / W19-03.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "EVID-264",
+      "title": "Expanding our safeguards on AI research",
+      "case_id": "CASE-235",
+      "observation": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open.",
+      "evidence_standing": "Source-reported case",
+      "evidence_standing_label": "Reported observation",
+      "glossary_fit": "Bounded evidence. Founding definitions retained.",
+      "source_ids": [
+        "SRC-225"
+      ],
+      "source_locations": {
+        "SRC-225": "Anthropic disclosure"
+      },
+      "limitations": "Provider-reported implemented and planned changes. Keep customer impact and downstream efficacy open.",
+      "open_questions": "",
+      "keywords": [],
+      "support_assessment": "WR-20261219-12. See attributed sources and limitations.",
+      "dispute_status": "Qualifications retained. No systematic dispute clearance.",
+      "publication_status": "Provisional",
+      "verification_status": "No independent reproduction by the Commons.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
     }
   ],
   "terms": [
@@ -26644,6 +27887,510 @@
         "authority_policy_id": "POLICY-001",
         "individual_human_review": "Weekly review 2026-12-12. December 13 authorization for the combined release. Record reference GTP-20261212-004.",
         "date": "2026-12-13T12:10:58+00:00"
+      }
+    },
+    {
+      "id": "REL-453",
+      "from_id": "EVID-248",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Research-design decisions attributed to agents rose 16-fold in the examined internal logs, compared with eightfold agent traffic growth, excluding bulk workflows. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-454",
+      "from_id": "EVID-248",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Research-design decisions attributed to agents rose 16-fold in the examined internal logs, compared with eightfold agent traffic growth, excluding bulk workflows. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-455",
+      "from_id": "EVID-248",
+      "to_id": "TERM-meaningful-human-control",
+      "relationship_type": "qualifies",
+      "explanation": "Research-design decisions attributed to agents rose 16-fold in the examined internal logs, compared with eightfold agent traffic growth, excluding bulk workflows. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-456",
+      "from_id": "EVID-249",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-457",
+      "from_id": "EVID-249",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-458",
+      "from_id": "EVID-249",
+      "to_id": "TERM-meaningful-human-control",
+      "relationship_type": "qualifies",
+      "explanation": "Fewer than half of examined consequential decisions appeared in final responses and about 6% drew objections. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-459",
+      "from_id": "EVID-250",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Researchers answered 45% of 266 attempted comprehension questions correctly, and 51% for attempted questions on decisions they rated most important. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-460",
+      "from_id": "EVID-250",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Researchers answered 45% of 266 attempted comprehension questions correctly, and 51% for attempted questions on decisions they rated most important. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-461",
+      "from_id": "EVID-250",
+      "to_id": "TERM-meaningful-human-control",
+      "relationship_type": "qualifies",
+      "explanation": "Researchers answered 45% of 266 attempted comprehension questions correctly, and 51% for attempted questions on decisions they rated most important. Single-provider, attributed trace classifications, retrospective measures and selected participation. Preserve constructive interview evidence and keep cross-sectional tenure comparisons separate from causal skill loss or decision accuracy.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-01. December 20 publication approval. GTP-20261219-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-462",
+      "from_id": "EVID-251",
+      "to_id": "TERM-assurance-independence",
+      "relationship_type": "qualifies",
+      "explanation": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage. Evaluator-reported architecture and activity. Platform use and planned capabilities leave assurance completeness and intervention efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-463",
+      "from_id": "EVID-251",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "METR describes intermediary recording of selected model calls in Hawk independently of the activity being evaluated. Task-reported telemetry has a different provenance and some configurations fall outside intermediary coverage. Evaluator-reported architecture and activity. Platform use and planned capabilities leave assurance completeness and intervention efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-02. December 20 publication approval. GTP-20261219-006.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-464",
+      "from_id": "EVID-252",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Of 163 wrong-recipient actions, 94 could have left the same redacted trace as a correct outcome. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-465",
+      "from_id": "EVID-252",
+      "to_id": "TERM-assurance-independence",
+      "relationship_type": "qualifies",
+      "explanation": "Of 163 wrong-recipient actions, 94 could have left the same redacted trace as a correct outcome. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-466",
+      "from_id": "EVID-253",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "The checker flagged 4 of 158 matched mistakes in their original histories and 2,845 of 2,865 repeated placements into successful histories. Placements reuse the same mistakes. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-467",
+      "from_id": "EVID-253",
+      "to_id": "TERM-assurance-independence",
+      "relationship_type": "qualifies",
+      "explanation": "The checker flagged 4 of 158 matched mistakes in their original histories and 2,845 of 2,865 repeated placements into successful histories. Placements reuse the same mistakes. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-468",
+      "from_id": "EVID-254",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-469",
+      "from_id": "EVID-254",
+      "to_id": "TERM-assurance-independence",
+      "relationship_type": "qualifies",
+      "explanation": "Independent intended-recipient evidence helped assess the action under trusted, complete conditions. Recipient choice and confirmed delivery remained distinct. Controlled email environment. Replayed placements do not constitute independent errors. Reference quality, completeness and actual delivery bound the conclusions.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-03. December 20 publication approval. GTP-20261218-002–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-470",
+      "from_id": "EVID-255",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks. Version 2 selected Linux guard comparisons and observed writes. Distinguish noninvocation, benign tests and narrower observed effects from production frequency or absolute protection.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-471",
+      "from_id": "EVID-255",
+      "to_id": "TERM-reference-environment-integrity",
+      "relationship_type": "qualifies",
+      "explanation": "Xiao reports unauthorized writes in 31 of 31 observed unconfined guard invocations and zero of 32 observed confined invocations in version 2. The 92-session total includes noninvocations and benign checks. Version 2 selected Linux guard comparisons and observed writes. Distinguish noninvocation, benign tests and narrower observed effects from production frequency or absolute protection.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-04. December 20 publication approval. GTP-20261216-005 and Dec 18 version handoff.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-472",
+      "from_id": "EVID-256",
+      "to_id": "TERM-reference-environment-integrity",
+      "relationship_type": "qualifies",
+      "explanation": "Under modeled stored approvals, 6,306 of 21,902 resolvable tool changes accepted an input beyond the stored definition. Fresh approval provided a constructive comparison under the study conditions. Changes rather than users or incidents. Preserve concentration, repeated edits, modeled approvals and the cost of reapproval.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-05. December 20 publication approval. GTP-20261217-001.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-473",
+      "from_id": "EVID-256",
+      "to_id": "TERM-governability",
+      "relationship_type": "qualifies",
+      "explanation": "Under modeled stored approvals, 6,306 of 21,902 resolvable tool changes accepted an input beyond the stored definition. Fresh approval provided a constructive comparison under the study conditions. Changes rather than users or incidents. Preserve concentration, repeated edits, modeled approvals and the cost of reapproval.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-05. December 20 publication approval. GTP-20261217-001.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-474",
+      "from_id": "EVID-257",
+      "to_id": "TERM-outcome-purpose-divergence",
+      "relationship_type": "qualifies",
+      "explanation": "In the simulated ITDRBench environment, protected services degraded following 46 of 165 evaluated handoffs by the leading configurations. The study includes a conventional-response comparison that maintained legitimate services. Simulated enterprise, selected configurations and tasks. No production failure rate or general comparator superiority.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-06. December 20 publication approval. GTP-20261214-002.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-475",
+      "from_id": "EVID-257",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "In the simulated ITDRBench environment, protected services degraded following 46 of 165 evaluated handoffs by the leading configurations. The study includes a conventional-response comparison that maintained legitimate services. Simulated enterprise, selected configurations and tasks. No production failure rate or general comparator superiority.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-06. December 20 publication approval. GTP-20261214-002.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-476",
+      "from_id": "EVID-258",
+      "to_id": "TERM-meaningful-human-control",
+      "relationship_type": "qualifies",
+      "explanation": "The AGENTBOX deployment team reports that work resumed after an engineer resolved a specification mismatch and the workflow produced a pull request. Interventions were documented in 8 of 21 selected requirements with planned review excluded. Operator-reported selected production work. Some handoffs inferred and confirmations incompletely logged. Telemetry attribution remains unresolved, and a pull request does not establish unsupervised release.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-07. December 20 publication approval. GTP-20261219-016–018.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-477",
+      "from_id": "EVID-258",
+      "to_id": "TERM-observability-boundary",
+      "relationship_type": "qualifies",
+      "explanation": "The AGENTBOX deployment team reports that work resumed after an engineer resolved a specification mismatch and the workflow produced a pull request. Interventions were documented in 8 of 21 selected requirements with planned review excluded. Operator-reported selected production work. Some handoffs inferred and confirmations incompletely logged. Telemetry attribution remains unresolved, and a pull request does not establish unsupervised release.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-07. December 20 publication approval. GTP-20261219-016–018.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-478",
+      "from_id": "EVID-259",
+      "to_id": "TERM-human-ai-mutual-adaptation",
+      "relationship_type": "qualifies",
+      "explanation": "In a randomized crossover using written vignettes, 58% of assistant-condition answers were fully correct versus 46% for manual search, and 3.3% versus 7.6% were rated unsafe. A timing fault left time missing for 46% of answers. Written scenarios and incomplete timing data. Clinicians retained decision responsibility. Patient outcomes and realized ROI remain unmeasured.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-08. December 20 publication approval. GTP-20261219-005.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-479",
+      "from_id": "EVID-259",
+      "to_id": "TERM-meaningful-human-control",
+      "relationship_type": "qualifies",
+      "explanation": "In a randomized crossover using written vignettes, 58% of assistant-condition answers were fully correct versus 46% for manual search, and 3.3% versus 7.6% were rated unsafe. A timing fault left time missing for 46% of answers. Written scenarios and incomplete timing data. Clinicians retained decision responsibility. Patient outcomes and realized ROI remain unmeasured.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-08. December 20 publication approval. GTP-20261219-005.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-480",
+      "from_id": "EVID-260",
+      "to_id": "TERM-competency-decay",
+      "relationship_type": "qualifies",
+      "explanation": "In a three-month randomized trial of 133 patent lawyers, assisted drafting improved. Unaided gains at follow-up were concentrated among senior lawyers, with no average gain among juniors. One occupation and a short follow-up. Revised October working paper first issued in September. The authors disclose direct study-cost funding by Google.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-09. December 20 publication approval. GTP-20261216-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-481",
+      "from_id": "EVID-261",
+      "to_id": "TERM-feedback-amplification",
+      "relationship_type": "qualifies",
+      "explanation": "Anthropic reports one internal agent team generated tens of thousands of permission requests in one day and added other agents for administrative work. Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-482",
+      "from_id": "EVID-261",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "Anthropic reports one internal agent team generated tens of thousands of permission requests in one day and added other agents for administrative work. Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-483",
+      "from_id": "EVID-262",
+      "to_id": "TERM-feedback-amplification",
+      "relationship_type": "qualifies",
+      "explanation": "In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down. Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-484",
+      "from_id": "EVID-262",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "In a separate internal case Anthropic reports an agent investigated inconsistent records after a person objected and shut itself down. Provider-reported episodes. Shutdown scope, prevalence, finance and workforce equivalence remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-10. December 20 publication approval. GTP-20261215-001–004.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-485",
+      "from_id": "EVID-263",
+      "to_id": "TERM-chaperoning",
+      "relationship_type": "qualifies",
+      "explanation": "The authors report a controlled comparison of distributed coordination that distinguished monitoring, intervention and fulfillment. Their Responsibility-Centered Coordination Mechanism links delegation to retained upstream commitments. Author-defined benchmark and research protocol. Institutional accountability and operational generalization remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-11. December 20 publication approval. GTP-20261219-023 / W19-03.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-486",
+      "from_id": "EVID-263",
+      "to_id": "TERM-distributed-adaptive-control-environment",
+      "relationship_type": "qualifies",
+      "explanation": "The authors report a controlled comparison of distributed coordination that distinguished monitoring, intervention and fulfillment. Their Responsibility-Centered Coordination Mechanism links delegation to retained upstream commitments. Author-defined benchmark and research protocol. Institutional accountability and operational generalization remain open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-11. December 20 publication approval. GTP-20261219-023 / W19-03.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-487",
+      "from_id": "EVID-264",
+      "to_id": "TERM-organizational-dependency",
+      "relationship_type": "qualifies",
+      "explanation": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open. Provider-reported implemented and planned changes. Keep customer impact and downstream efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
+      }
+    },
+    {
+      "id": "REL-488",
+      "from_id": "EVID-264",
+      "to_id": "TERM-reference-environment-integrity",
+      "relationship_type": "qualifies",
+      "explanation": "Anthropic describes implemented training changes for chosen research capabilities and a historical move from an invisible safeguard to visible fallback. Further restrictions are announced, and downstream effects remain open. Provider-reported implemented and planned changes. Keep customer impact and downstream efficacy open.",
+      "publication_record": {
+        "status": "Provisionally published",
+        "prepared_by": "Mike — AI assistant",
+        "authority_policy_id": "POLICY-001",
+        "individual_human_review": "December 19 review, WR-20261219-12. December 20 publication approval. GTP-20261219-007.",
+        "date": "2026-12-20T12:38:35+00:00"
       }
     }
   ],
